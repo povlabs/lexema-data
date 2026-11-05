@@ -1,0 +1,12 @@
+GET https://kaikki.org/dictionary/downloads/it/it-extract.jsonl.gz
+HTTP 200
+accept-ranges: bytes
+cache-control: max-age=600
+connection: keep-alive
+content-length: 43849715
+content-type: application/octet-stream
+date: Thu, 05 Nov 2026 14:43:34 GMT
+etag: "6ae503a0-29d17f3"
+expires: Thu, 05 Nov 2026 14:53:34 GMT
+last-modified: Fri, 30 Oct 2026 20:52:48 GMT
+server: nginx/1.24.0 (Ubuntu)

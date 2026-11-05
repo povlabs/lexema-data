@@ -1,0 +1,1672 @@
+MINOR it WIKTWORDS STARTED: Thu Oct 29 09:41:24 AM EET 2026
+2026-10-29 09:41:24,509 INFO: Capturing words for all available languages
+2026-10-29 09:41:24,517 INFO: First phase - extracting templates, macros, and pages
+2026-10-29 09:41:24,518 INFO: skip_extract_dump: False, save_pages_path: None
+2026-10-29 09:41:24,518 INFO: dump file path: /home/ubuntu/temp-wiktionary/editions/it/data/itwiktionary-20261001-pages-articles.xml.bz2
+2026-10-29 09:41:25,191 INFO:   ... 10000 raw pages collected
+2026-10-29 09:41:25,726 INFO:   ... 20000 raw pages collected
+2026-10-29 09:41:26,226 INFO:   ... 30000 raw pages collected
+2026-10-29 09:41:26,886 INFO:   ... 40000 raw pages collected
+2026-10-29 09:41:27,706 INFO:   ... 50000 raw pages collected
+2026-10-29 09:41:28,424 INFO:   ... 60000 raw pages collected
+2026-10-29 09:41:29,276 INFO:   ... 70000 raw pages collected
+2026-10-29 09:41:30,091 INFO:   ... 80000 raw pages collected
+2026-10-29 09:41:30,848 INFO:   ... 90000 raw pages collected
+2026-10-29 09:41:31,569 INFO:   ... 100000 raw pages collected
+2026-10-29 09:41:32,238 INFO:   ... 110000 raw pages collected
+2026-10-29 09:41:33,091 INFO:   ... 120000 raw pages collected
+2026-10-29 09:41:33,945 INFO:   ... 130000 raw pages collected
+2026-10-29 09:41:34,507 INFO:   ... 140000 raw pages collected
+2026-10-29 09:41:35,023 INFO:   ... 150000 raw pages collected
+2026-10-29 09:41:35,619 INFO:   ... 160000 raw pages collected
+2026-10-29 09:41:36,176 INFO:   ... 170000 raw pages collected
+2026-10-29 09:41:36,771 INFO:   ... 180000 raw pages collected
+2026-10-29 09:41:37,274 INFO:   ... 190000 raw pages collected
+2026-10-29 09:41:37,780 INFO:   ... 200000 raw pages collected
+2026-10-29 09:41:38,364 INFO:   ... 210000 raw pages collected
+2026-10-29 09:41:38,990 INFO:   ... 220000 raw pages collected
+2026-10-29 09:41:39,493 INFO:   ... 230000 raw pages collected
+2026-10-29 09:41:39,994 INFO:   ... 240000 raw pages collected
+2026-10-29 09:41:40,571 INFO:   ... 250000 raw pages collected
+2026-10-29 09:41:41,074 INFO:   ... 260000 raw pages collected
+2026-10-29 09:41:41,648 INFO:   ... 270000 raw pages collected
+2026-10-29 09:41:42,260 INFO:   ... 280000 raw pages collected
+2026-10-29 09:41:42,870 INFO:   ... 290000 raw pages collected
+2026-10-29 09:41:43,496 INFO:   ... 300000 raw pages collected
+2026-10-29 09:41:44,109 INFO:   ... 310000 raw pages collected
+2026-10-29 09:41:44,691 INFO:   ... 320000 raw pages collected
+2026-10-29 09:41:45,253 INFO:   ... 330000 raw pages collected
+2026-10-29 09:41:45,851 INFO:   ... 340000 raw pages collected
+2026-10-29 09:41:46,473 INFO:   ... 350000 raw pages collected
+2026-10-29 09:41:47,069 INFO:   ... 360000 raw pages collected
+2026-10-29 09:41:47,567 INFO:   ... 370000 raw pages collected
+2026-10-29 09:41:48,056 INFO:   ... 380000 raw pages collected
+2026-10-29 09:41:48,557 INFO:   ... 390000 raw pages collected
+2026-10-29 09:41:49,282 INFO:   ... 400000 raw pages collected
+2026-10-29 09:41:50,136 INFO:   ... 410000 raw pages collected
+2026-10-29 09:41:50,656 INFO:   ... 420000 raw pages collected
+2026-10-29 09:41:51,170 INFO:   ... 430000 raw pages collected
+2026-10-29 09:41:51,782 INFO:   ... 440000 raw pages collected
+2026-10-29 09:41:52,438 INFO:   ... 450000 raw pages collected
+2026-10-29 09:41:53,143 INFO:   ... 460000 raw pages collected
+2026-10-29 09:41:53,782 INFO:   ... 470000 raw pages collected
+2026-10-29 09:41:54,413 INFO:   ... 480000 raw pages collected
+2026-10-29 09:41:55,056 INFO:   ... 490000 raw pages collected
+2026-10-29 09:41:55,702 INFO:   ... 500000 raw pages collected
+2026-10-29 09:41:56,348 INFO:   ... 510000 raw pages collected
+2026-10-29 09:41:56,996 INFO:   ... 520000 raw pages collected
+2026-10-29 09:41:57,748 INFO:   ... 530000 raw pages collected
+2026-10-29 09:41:58,514 INFO:   ... 540000 raw pages collected
+2026-10-29 09:41:59,235 INFO:   ... 550000 raw pages collected
+2026-10-29 09:41:59,959 INFO:   ... 560000 raw pages collected
+2026-10-29 09:42:00,671 INFO:   ... 570000 raw pages collected
+2026-10-29 09:42:01,417 INFO:   ... 580000 raw pages collected
+2026-10-29 09:42:02,145 INFO:   ... 590000 raw pages collected
+2026-10-29 09:42:02,922 INFO:   ... 600000 raw pages collected
+2026-10-29 09:42:03,639 INFO:   ... 610000 raw pages collected
+2026-10-29 09:42:04,216 INFO:   ... 620000 raw pages collected
+2026-10-29 09:42:04,837 INFO:   ... 630000 raw pages collected
+2026-10-29 09:42:05,491 INFO:   ... 640000 raw pages collected
+2026-10-29 09:42:06,209 INFO:   ... 650000 raw pages collected
+2026-10-29 09:42:06,894 INFO:   ... 660000 raw pages collected
+2026-10-29 09:42:07,519 INFO:   ... 670000 raw pages collected
+2026-10-29 09:42:08,150 INFO:   ... 680000 raw pages collected
+2026-10-29 09:42:08,788 INFO:   ... 690000 raw pages collected
+2026-10-29 09:42:09,429 INFO:   ... 700000 raw pages collected
+2026-10-29 09:42:10,091 INFO:   ... 710000 raw pages collected
+2026-10-29 09:42:10,754 INFO:   ... 720000 raw pages collected
+2026-10-29 09:42:11,408 INFO:   ... 730000 raw pages collected
+2026-10-29 09:42:12,062 INFO:   ... 740000 raw pages collected
+2026-10-29 09:42:12,618 INFO:   ... 750000 raw pages collected
+2026-10-29 09:42:13,140 INFO:   ... 760000 raw pages collected
+2026-10-29 09:42:13,688 INFO:   ... 770000 raw pages collected
+2026-10-29 09:42:14,233 INFO:   ... 780000 raw pages collected
+2026-10-29 09:42:16,900 INFO: Analyzing which templates should be expanded before parsing
+2026-10-29 09:42:17,409 INFO: Second phase - processing pages
+aglio: DEBUG: no corresponding start tag found for </center> at ['aglio'] parsing aglio/???/??????
+dawn/Inglese/Sostantivo: DEBUG: Unknown section: Esempio at ['dawn']
+andarsene/Italiano/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['andarsene']
+ciammiéllo/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['ciammiéllo']
+in: DEBUG: ITALIC not properly closed on the same line at ['in'] parsing in/???/?????? / ???
+ésca/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['ésca']
+jug/Croato/Termini correlati: DEBUG: Unknown section: Declinazione at ['jug']
+birbia/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['birbia']
+ommacaro/Napoletano: DEBUG: Unknown section: Esclamazione at ['ommacaro']
+depend: DEBUG: ITALIC not properly closed on the same line at ['depend'] parsing depend/???/?????? / ???
+frigid/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['frigid']
+vulésse Ddìo/Napoletano: DEBUG: Unknown section: Esclamazione at ['vulésse Ddìo']
+Gelboliv: DEBUG: BOLD not properly closed on the same line at ['Gelboliv'] parsing Gelboliv/???/?????? / ???
+fóss 'o ciélo/Napoletano: DEBUG: Unknown section: Esclamazione at ["fóss 'o ciélo"]
+Chiaja/Napoletano/Nome proprio: DEBUG: Unknown section: Fraseologia at ['Chiaja']
+vigile del fuoco: DEBUG: ITALIC not properly closed on the same line at ['vigile del fuoco'] parsing vigile del fuoco/???/?????? / ???
+abdomen/Latino/Sostantivo: DEBUG: Unknown section: Declinazione at ['abdomen']
+cancaro/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['cancaro']
+y: DEBUG: HTML tag <p> not properly closed at ['y'] parsing y/???/?????? / ???
+started on line 41, detected on line 83
+reebruin: DEBUG: ITALIC not properly closed on the same line at ['reebruin'] parsing reebruin/???/?????? / ???
+charitable: DEBUG: ITALIC not properly closed on the same line at ['charitable'] parsing charitable/???/?????? / ???
+charitable: DEBUG: ITALIC not properly closed on the same line at ['charitable'] parsing charitable/???/?????? / ???
+come to mind: DEBUG: ITALIC not properly closed on the same line at ['come to mind'] parsing come to mind/???/?????? / ???
+tiramòle/Napoletano/Sostantivo: DEBUG: Unknown section: Varaizione at ['tiramòle']
+copy: DEBUG: ITALIC not properly closed on the same line at ['copy'] parsing copy/???/?????? / ???
+berechtigt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['berechtigt']
+appilà 'a vócca/Napoletano: DEBUG: Unknown section: Frase verbale at ["appilà 'a vócca"]
+bleich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bleich']
+bewegungslos/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bewegungslos']
+barbarisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['barbarisch']
+un/Italiano/Termini correlati: DEBUG: Unknown section: Declinazione at ['un']
+bedrohlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bedrohlich']
+abbilden/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['abbilden']
+britisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['britisch']
+rainfall: DEBUG: ITALIC not properly closed on the same line at ['rainfall'] parsing rainfall/???/?????? / ???
+Bauchdecke: DEBUG: ITALIC not properly closed on the same line at ['Bauchdecke'] parsing Bauchdecke/???/?????? / ???
+Balgerei: DEBUG: ITALIC not properly closed on the same line at ['Balgerei'] parsing Balgerei/???/?????? / ???
+abgenutzt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgenutzt']
+emancipator: DEBUG: ITALIC not properly closed on the same line at ['emancipator'] parsing emancipator/???/?????? / ???
+biologisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['biologisch']
+un/Veneto/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['un']
+Blutentnahme: DEBUG: ITALIC not properly closed on the same line at ['Blutentnahme'] parsing Blutentnahme/???/?????? / ???
+beachtlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['beachtlich']
+brach/Tedesco/Parole derivate: DEBUG: Unknown section: Declinazione at ['brach']
+malefactor: DEBUG: ITALIC not properly closed on the same line at ['malefactor'] parsing malefactor/???/?????? / ???
+bereichert/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bereichert']
+Bewerbung: DEBUG: ITALIC not properly closed on the same line at ['Bewerbung'] parsing Bewerbung/???/?????? / ???
+butu/Creolo giamaicano/Sostantivo: DEBUG: Unknown section: Esempio at ['butu']
+nickel: DEBUG: HTML tag <div> not properly closed at ['nickel'] parsing nickel/???/??? ???
+started on line 68, detected on line 81
+Beester/Basso sassone/Sostantivo: DEBUG: Unknown section: Esempio at ['Beester']
+dulóre/Napoletano/Varianti: DEBUG: Unknown section: Fraseologia at ['dulóre']
+Blutfleck: DEBUG: ITALIC not properly closed on the same line at ['Blutfleck'] parsing Blutfleck/???/?????? / ???
+scella: DEBUG: ITALIC not properly closed on the same line at ['scella'] parsing scella/???/??????
+scella/:Template:-scel-/Sostantivo: DEBUG: Unknown section: Disposizione e rapportimodifica at ['scella']
+scella/:Template:-scel-/Sostantivo: DEBUG: Unknown section: Confinimodifica at ['scella']
+strùnzo/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['strùnzo']
+Blutgruppe: DEBUG: ITALIC not properly closed on the same line at ['Blutgruppe'] parsing Blutgruppe/???/?????? / ???
+na/Veneto/Termini correlati: DEBUG: Unknown section: Declinazione at ['na']
+bewirken/Tedesco/Pronuncia: DEBUG: Unknown section: Coniugazione at ['bewirken']
+beeindruckend/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['beeindruckend']
+tené mente/Napoletano: DEBUG: Unknown section: Frase verbale at ['tené mente']
+bargeldlos/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bargeldlos']
+plateau: DEBUG: ITALIC not properly closed on the same line at ['plateau'] parsing plateau/???/?????? / ???
+Blutlache: DEBUG: ITALIC not properly closed on the same line at ['Blutlache'] parsing Blutlache/???/?????? / ???
+blinken/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['blinken']
+butterweich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['butterweich']
+beeinflussen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['beeinflussen']
+bischöflich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bischöflich']
+arancinu/Siciliano/Sostantivo: DEBUG: Unknown section: Vedi anche at ['arancinu']
+bearbeitbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bearbeitbar']
+abfallen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abfallen']
+misantropia: DEBUG: ITALIC not properly closed on the same line at ['misantropia'] parsing misantropia/???/?????? / ???
+beliebig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['beliebig']
+begraben/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['begraben']
+brandig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['brandig']
+betrunken/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['betrunken']
+bearbeiten/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['bearbeiten']
+aggettivo/Italiano/Sinonimi: DEBUG: Unknown section: Polirematiche at ['aggettivo']
+blu genziana: DEBUG: ITALIC not properly closed on the same line at ['blu genziana'] parsing blu genziana/???/?????? / ???
+pastelblauw: DEBUG: ITALIC not properly closed on the same line at ['pastelblauw'] parsing pastelblauw/???/?????? / ???
+Bigamist: DEBUG: ITALIC not properly closed on the same line at ['Bigamist'] parsing Bigamist/???/?????? / ???
+brennen/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['brennen']
+Blutplasma: DEBUG: ITALIC not properly closed on the same line at ['Blutplasma'] parsing Blutplasma/???/?????? / ???
+conjugation: DEBUG: ITALIC not properly closed on the same line at ['conjugation'] parsing conjugation/???/?????? / ???
+beerdigen/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['beerdigen']
+téla/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['téla']
+beerdigt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['beerdigt']
+passà appriésso/Napoletano: DEBUG: Unknown section: Frase verbale at ['passà appriésso']
+Blutrausch: DEBUG: ITALIC not properly closed on the same line at ['Blutrausch'] parsing Blutrausch/???/?????? / ???
+beliebt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['beliebt']
+barmherzig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['barmherzig']
+Blutsauger: DEBUG: ITALIC not properly closed on the same line at ['Blutsauger'] parsing Blutsauger/???/?????? / ???
+perzóna/Napoletano/Sillabazione: DEBUG: Unknown section: Verzioni at ['perzóna']
+abgezehrt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgezehrt']
+malleable: DEBUG: ITALIC not properly closed on the same line at ['malleable'] parsing malleable/???/?????? / ???
+bitterlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bitterlich']
+abklopfen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abklopfen']
+editor: DEBUG: ITALIC not properly closed on the same line at ['editor'] parsing editor/???/?????? / ???
+arbor/Latino/Sostantivo: DEBUG: Unknown section: derivati in lingue neolatine at ['arbor']
+Besenstiel: DEBUG: ITALIC not properly closed on the same line at ['Besenstiel'] parsing Besenstiel/???/?????? / ???
+abgekocht/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgekocht']
+blutstillend/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['blutstillend']
+abgeschabt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgeschabt']
+most/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['most']
+most/Serbo/Sostantivo: DEBUG: Unknown section: In alfabeto cirillico at ['most']
+abstrakt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abstrakt']
+balsamisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['balsamisch']
+abnormal/Tedesco/Contrari: DEBUG: Unknown section: Declinazione at ['abnormal']
+abfeuern/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['abfeuern']
+abgekoppelt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgekoppelt']
+abkochen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abkochen']
+abgeschieden/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgeschieden']
+absetzbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['absetzbar']
+hel/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['hel']
+brown/Inglese/Pronuncia: WARNING: key='en_url' not defined in Sound at ['brown']
+debole: DEBUG: ITALIC not properly closed on the same line at ['debole'] parsing debole/???/?????? / ???
+belastet/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['belastet']
+Blutuntersuchung: DEBUG: ITALIC not properly closed on the same line at ['Blutuntersuchung'] parsing Blutuntersuchung/???/?????? / ???
+soggetto di diritto: DEBUG: ITALIC not properly closed on the same line at ['soggetto di diritto'] parsing soggetto di diritto/???/?????? / ???
+Rruma/Siciliano/Nome proprio: DEBUG: Unknown section: Vedi anche at ['Rruma']
+blondschimmernd/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['blondschimmernd']
+prèna/Napoletano/Aggettivo: DEBUG: Unknown section: Sinonimo at ['prèna']
+rattàrse 'a panza/Napoletano: DEBUG: Unknown section: Frase verbale at ["rattàrse 'a panza"]
+gràveta/Napoletano/Aggettivo: DEBUG: Unknown section: Sinonimo at ['gràveta']
+abgrundtief/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abgrundtief']
+grattàrse 'a panza/Napoletano: DEBUG: Unknown section: Frase verbale at ["grattàrse 'a panza"]
+abfliegen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abfliegen']
+abkratzbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abkratzbar']
+abnehmbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abnehmbar']
+Bademantel: DEBUG: ITALIC not properly closed on the same line at ['Bademantel'] parsing Bademantel/???/?????? / ???
+dà a mmagnà/Napoletano: DEBUG: Unknown section: Frase verbale at ['dà a mmagnà']
+biblisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['biblisch']
+abdichten/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abdichten']
+stà a pappalardiéllo/Napoletano: DEBUG: Unknown section: Frase verbale at ['stà a pappalardiéllo']
+abladen/Tedesco/Contrari: DEBUG: Unknown section: Coniugazione at ['abladen']
+bedauerlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bedauerlich']
+Barschaft: DEBUG: ITALIC not properly closed on the same line at ['Barschaft'] parsing Barschaft/???/?????? / ???
+correspond: DEBUG: ITALIC not properly closed on the same line at ['correspond'] parsing correspond/???/?????? / ???
+ghost: DEBUG: ITALIC not properly closed on the same line at ['ghost'] parsing ghost/???/?????? / ???
+neverzale/Napoletano/Aggettivo: DEBUG: Unknown section: Sinonimo at ['neverzale']
+lues: DEBUG: ITALIC not properly closed on the same line at ['lues'] parsing lues/???/?????? / ???
+astronumia/Siciliano/Sostantivo: DEBUG: Unknown section: Vedi anche at ['astronumia']
+brutal/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['brutal']
+abheben/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['abheben']
+bewaldet/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bewaldet']
+bockbeinig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bockbeinig']
+abdrosseln/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abdrosseln']
+bequem/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bequem']
+Blutader: DEBUG: ITALIC not properly closed on the same line at ['Blutader'] parsing Blutader/???/?????? / ???
+abnutzungsfrei/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abnutzungsfrei']
+absondern/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['absondern']
+bunt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bunt']
+percorso: DEBUG: ITALIC not properly closed on the same line at ['percorso'] parsing percorso/???/?????? / ???
+abhobeln/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abhobeln']
+abdunkeln/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abdunkeln']
+neodym/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['neodym']
+dà annummenata/Napoletano: DEBUG: Unknown section: Frase verbale at ['dà annummenata']
+sparàgno/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['sparàgno']
+bedeutungslos/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bedeutungslos']
+Affekt: DEBUG: ITALIC not properly closed on the same line at ['Affekt'] parsing Affekt/???/?????? / ???
+nobel/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['nobel']
+nimh: DEBUG: ITALIC not properly closed on the same line at ['nimh'] parsing nimh/???/?????? / ???
+fà ària/Napoletano: DEBUG: Unknown section: Frase verbale at ['fà ària']
+anhängen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['anhängen']
+abscheulich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abscheulich']
+abholzen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abholzen']
+ołów/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ołów']
+baggern/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['baggern']
+abhorchen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abhorchen']
+arm/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['arm']
+amtlich: DEBUG: ITALIC not properly closed on the same line at ['amtlich'] parsing amtlich/???/?????? / ???
+altertümlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['altertümlich']
+amtlich/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['amtlich']
+akkurat/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['akkurat']
+äffen/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['äffen']
+pallad/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['pallad']
+affenartig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['affenartig']
+consolation: DEBUG: ITALIC not properly closed on the same line at ['consolation'] parsing consolation/???/?????? / ???
+platyna/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['platyna']
+радон/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['радон']
+anhänglich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['anhänglich']
+jì 'e cuórpo/Napoletano: DEBUG: Unknown section: Frase verbale at ["jì 'e cuórpo"]
+pluton/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['pluton']
+bean/Irlandese/Iperonimi: DEBUG: Unknown section: Declinazione at ['bean']
+рениум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['рениум']
+ändern/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['ändern']
+polon/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['polon']
+родиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['родиум']
+alltäglich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['alltäglich']
+the/Inglese/Articolo: DEBUG: Unknown section: Esempio at ['the']
+abendlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abendlich']
+potas/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['potas']
+рубидиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['рубидиум']
+abtropfen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abtropfen']
+prazeodym/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['prazeodym']
+рутениум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['рутениум']
+promet/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['promet']
+самариум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['самариум']
+Allwissenheit: DEBUG: ITALIC not properly closed on the same line at ['Allwissenheit'] parsing Allwissenheit/???/?????? / ???
+basisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['basisch']
+protaktyn/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['protaktyn']
+Apparoot/Basso sassone/Sostantivo: DEBUG: Unknown section: Esempio at ['Apparoot']
+селен/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['селен']
+Abrechnung: DEBUG: ITALIC not properly closed on the same line at ['Abrechnung'] parsing Abrechnung/???/?????? / ???
+rtęć/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['rtęć']
+denùcchio/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['denùcchio']
+altklug/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['altklug']
+akrobatisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['akrobatisch']
+shrimp/Inglese/Verbo: DEBUG: Unknown section: Coniugazione at ['shrimp']
+сиборгиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['сиборгиум']
+rubid/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['rubid']
+Bookstoben/Basso sassone/Proverbi e modi di dire: DEBUG: Unknown section: Esempio at ['Bookstoben']
+angeben/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['angeben']
+силициум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['силициум']
+ruten/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ruten']
+couchette: DEBUG: ITALIC not properly closed on the same line at ['couchette'] parsing couchette/???/?????? / ???
+abwaschbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abwaschbar']
+скандиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['скандиум']
+ógna/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['ógna']
+verzar/Veneto/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['verzar']
+стронциум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['стронциум']
+rutherford/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['rutherford']
+сулфур/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['сулфур']
+abrichtbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abrichtbar']
+samar/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['samar']
+технициум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['технициум']
+abschmecken/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abschmecken']
+abwechslungsreich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['abwechslungsreich']
+culus: DEBUG: ITALIC not properly closed on the same line at ['culus'] parsing culus/???/?????? / ???
+achtfach/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['achtfach']
+титан/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['титан']
+basteln/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['basteln']
+ториум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['ториум']
+seaborg/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['seaborg']
+aneinanderliegend/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['aneinanderliegend']
+andeuten/Tedesco/Sinonimi: DEBUG: Unknown section: Coniugazione at ['andeuten']
+тулиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['тулиум']
+angedockt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['angedockt']
+amüsant/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['amüsant']
+уран/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['уран']
+фермиу/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['фермиу']
+siarka/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['siarka']
+coccige: DEBUG: BOLD not properly closed on the same line at ['coccige'] parsing coccige/???/??? ???
+Bastler: DEBUG: ITALIC not properly closed on the same line at ['Bastler'] parsing Bastler/???/?????? / ???
+abrunden/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['abrunden']
+флуор/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['флуор']
+afrikanisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['afrikanisch']
+dùdece/Napoletano: DEBUG: Unknown section: Numerale at ['dùdece']
+chronology: DEBUG: ITALIC not properly closed on the same line at ['chronology'] parsing chronology/???/?????? / ???
+dùrece/Napoletano: DEBUG: Unknown section: Numerale at ['dùrece']
+constipation: DEBUG: ITALIC not properly closed on the same line at ['constipation'] parsing constipation/???/?????? / ???
+фосфор/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['фосфор']
+trìdece/Napoletano: DEBUG: Unknown section: Numerale at ['trìdece']
+abschrecken/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['abschrecken']
+anerkennen/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['anerkennen']
+anal/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['anal']
+politeness: DEBUG: ITALIC not properly closed on the same line at ['politeness'] parsing politeness/???/?????? / ???
+cartedda: DEBUG: ITALIC not properly closed on the same line at ['cartedda'] parsing cartedda/???/??????
+serbatoio: DEBUG: ITALIC not properly closed on the same line at ['serbatoio'] parsing serbatoio/???/?????? / ???
+франциум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['франциум']
+хасиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['хасиум']
+analog/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['analog']
+puff/Inglese/Verbo: DEBUG: Unknown section: Parole correlate at ['puff']
+хафниум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['хафниум']
+bringen/Tedesco/Sinonimi: DEBUG: Unknown section: Declinazione at ['bringen']
+lingua/Giudeo-spagnolo/Parole derivate: DEBUG: Unknown section: Ortografia alternativa at ['lingua']
+хелиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['хелиум']
+cràpa/Napoletano/Sostantivo: DEBUG: Unknown section: Esempio at ['cràpa']
+baden/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['baden']
+холмиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['холмиум']
+Pentecoste: DEBUG: BOLD not properly closed on the same line at ['Pentecoste'] parsing Pentecoste/???/?????? / ???
+хром/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['хром']
+technet/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['technet']
+tellur/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['tellur']
+цезиум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['цезиум']
+terb/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['terb']
+roh/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['roh']
+aggressiv/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['aggressiv']
+tlen/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['tlen']
+цериум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['цериум']
+aktyn/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['aktyn']
+analysiert/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['analysiert']
+tor/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['tor']
+Fleischmesser: DEBUG: ITALIC not properly closed on the same line at ['Fleischmesser'] parsing Fleischmesser/???/?????? / ???
+цинк/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['цинк']
+alt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['alt']
+adelig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['adelig']
+tul/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['tul']
+liczba atomowa/Polacco/Locuzione nominale: DEBUG: Unknown section: Esempio at ['liczba atomowa']
+tytan/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['tytan']
+agieren/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['agieren']
+циркониум/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['циркониум']
+aatilli/Alabama/Sostantivo: DEBUG: Unknown section: Vedi anche at ['aatilli']
+chemiczny/Polacco/Aggettivo: DEBUG: Unknown section: Esempio at ['chemiczny']
+aatilliha/Alabama/Sostantivo: DEBUG: Unknown section: Vedi anche at ['aatilliha']
+anämisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['anämisch']
+uran/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['uran']
+pierwiastek/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['pierwiastek']
+altbekannt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['altbekannt']
+gelb/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['gelb']
+altdeutsch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['altdeutsch']
+wanad/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['wanad']
+układ okresowy/Polacco/Locuzione nominale: DEBUG: Unknown section: Esempio at ['układ okresowy']
+germoglio: DEBUG: ITALIC not properly closed on the same line at ['germoglio'] parsing germoglio/???/?????? / ???
+Ascanio: DEBUG: ITALIC not properly closed on the same line at ['Ascanio'] parsing Ascanio/???/?????? / ???
+wapń/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['wapń']
+ameryk/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ameryk']
+carota: DEBUG: ITALIC not properly closed on the same line at ['carota'] parsing carota/???/?????? / ???
+węgiel/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['węgiel']
+aktiviert/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['aktiviert']
+cesta: DEBUG: ITALIC not properly closed on the same line at ['cesta'] parsing cesta/???/?????? / ???
+cicere/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['cicere']
+amerikanisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['amerikanisch']
+wodór/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['wodór']
+amerikansk/Svedese/Aggettivo: DEBUG: Unknown section: Declinazione at ['amerikansk']
+consume: DEBUG: ITALIC not properly closed on the same line at ['consume'] parsing consume/???/?????? / ???
+alfabeto: DEBUG: ITALIC not properly closed on the same line at ['alfabeto'] parsing alfabeto/???/?????? / ???
+angelsächsisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['angelsächsisch']
+pronome/Italiano/Parole derivate: DEBUG: Unknown section: Polirematiche at ['pronome']
+złoto/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['złoto']
+angemessen/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['angemessen']
+żelazo/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['żelazo']
+carè/Napoletano/Sinonimi: DEBUG: Unknown section: Coniugazione at ['carè']
+anatomisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['anatomisch']
+etilato/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['etilato']
+etilato/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['etilato']
+angenehm/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['angenehm']
+Aminosäure: DEBUG: ITALIC not properly closed on the same line at ['Aminosäure'] parsing Aminosäure/???/?????? / ???
+geler: DEBUG: ITALIC not properly closed on the same line at ['geler'] parsing geler/???/?????? / ???
+хемиски/Macedone/Aggettivo: DEBUG: Unknown section: Esempio at ['хемиски']
+hus: DEBUG: ITALIC not properly closed on the same line at ['hus'] parsing hus/???/?????? / ???
+hus: DEBUG: ITALIC not properly closed on the same line at ['hus'] parsing hus/???/?????? / ???
+penetrate: DEBUG: ITALIC not properly closed on the same line at ['penetrate'] parsing penetrate/???/?????? / ???
+симбол/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['симбол']
+angespannt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['angespannt']
+horen/Olandese/Pronuncia: DEBUG: Unknown section: Coniugazione at ['horen']
+Iole: DEBUG: ITALIC not properly closed on the same line at ['Iole'] parsing Iole/???/?????? / ???
+vèvere/Napoletano/Verbo: DEBUG: Unknown section: Altre varianti tra i dialetti napoletani at ['vèvere']
+anbetungswürdig/Tedesco/Parole derivate: DEBUG: Unknown section: Declinazione at ['anbetungswürdig']
+akut/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['akut']
+vévere/Napoletano/Verbo: DEBUG: Unknown section: Altre varianti tra i dialetti napoletani at ['vévere']
+astat/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['astat']
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Participi
+started on line 11, detected on line 13
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Participi
+started on line 16, detected on line 17
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Participi
+started on line 20, detected on line 21
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Participi
+started on line 19, detected on line 21
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 31, detected on line 32
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 30, detected on line 32
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 35, detected on line 36
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 34, detected on line 36
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 39, detected on line 40
+contendere/Latino/Verbo: DEBUG: HTML tag <big> not properly closed at ['contendere'] parsing contendere/Infiniti
+started on line 38, detected on line 40
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 47, detected on line 48
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 46, detected on line 48
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 45, detected on line 48
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 55, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 54, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 53, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 52, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 51, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 50, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 49, detected on line 56
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 59, detected on line 66
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 58, detected on line 66
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 57, detected on line 66
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 67, detected on line 74
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 75, detected on line 82
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 83, detected on line 90
+counselor: DEBUG: ITALIC not properly closed on the same line at ['counselor'] parsing counselor/???/?????? / ???
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 91, detected on line 98
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 99, detected on line 106
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 108, detected on line 115
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 107, detected on line 115
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 116, detected on line 123
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 124, detected on line 131
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 132, detected on line 139
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 140, detected on line 147
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 148, detected on line 155
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 158, detected on line 165
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 157, detected on line 165
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 156, detected on line 165
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 166, detected on line 173
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 174, detected on line 181
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 182, detected on line 189
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 191, detected on line 198
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 190, detected on line 198
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 199, detected on line 206
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 207, detected on line 214
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 215, detected on line 222
+contendere/Latino/Verbo: DEBUG: HTML tag <small> not properly closed at ['contendere'] parsing contendere/Flessione
+started on line 223, detected on line 230
+allesfressend/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['allesfressend']
+azot/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['azot']
+negoziato: DEBUG: ITALIC not properly closed on the same line at ['negoziato'] parsing negoziato/???/?????? / ???
+berkel/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['berkel']
+fischen/Tedesco/Pronuncia: DEBUG: Unknown section: Coniugazione at ['fischen']
+beryl/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['beryl']
+lengua/Giudeo-spagnolo/Parole derivate: DEBUG: Unknown section: Ortografia alternativa at ['lengua']
+گفتن: DEBUG: HTML tag <div> not properly closed at ['گفتن'] parsing گفتن/???/?????? / ???
+started on line 189, detected on line 332
+گفتن: DEBUG: HTML tag <div> not properly closed at ['گفتن'] parsing گفتن/???/?????? / ???
+started on line 29, detected on line 332
+migliarino/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['migliarino']
+amortisieren/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['amortisieren']
+bohr/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['bohr']
+computer: DEBUG: ITALIC not properly closed on the same line at ['computer'] parsing computer/???/?????? / ???
+flotter: DEBUG: ITALIC not properly closed on the same line at ['flotter'] parsing flotter/???/?????? / ???
+بودن: DEBUG: HTML tag <div> not properly closed at ['بودن'] parsing بودن/???/?????? / ???
+started on line 150, detected on line 250
+بودن: DEBUG: HTML tag <div> not properly closed at ['بودن'] parsing بودن/???/?????? / ???
+started on line 31, detected on line 250
+brom/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['brom']
+aver/Veneto/Verbo: DEBUG: Unknown section: Coniugazione at ['aver']
+previdenziale/Italiano/Aggettivo: DEBUG: Unknown section: See also at ['previdenziale']
+cer/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['cer']
+agonise/Inglese/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['agonise']
+Amperestunde: DEBUG: ITALIC not properly closed on the same line at ['Amperestunde'] parsing Amperestunde/???/?????? / ???
+sparto/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['sparto']
+cez/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['cez']
+alabastro: DEBUG: ITALIC not properly closed on the same line at ['alabastro'] parsing alabastro/???/?????? / ???
+mpriesteto/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['mpriesteto']
+coprofago: DEBUG: ITALIC not properly closed on the same line at ['coprofago'] parsing coprofago/???/?????? / ???
+akademisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['akademisch']
+chrom/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['chrom']
+cyna/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['cyna']
+cynk/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['cynk']
+cyrkon/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['cyrkon']
+amputieren/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['amputieren']
+dysproz/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['dysproz']
+margine/Spanish: DEBUG: Unknown section: Verb at ['margine']
+你/Cinese/Termini correlati: DEBUG: Unknown section: Pronomi personali Cinesi: at ['你']
+einstein/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['einstein']
+erb/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['erb']
+Francesca: DEBUG: ITALIC not properly closed on the same line at ['Francesca'] parsing Francesca/???/?????? / ???
+τσάι/Greco/Pronuncia: DEBUG: Unknown section: Vedi anche at ['τσάι']
+europ/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['europ']
+teōtl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['teōtl']
+internato: DEBUG: ITALIC not properly closed on the same line at ['internato'] parsing internato/???/?????? / ???
+ferm/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ferm']
+lieggio/Napoletano/Aggettivo: DEBUG: Unknown section: Fraesologia at ['lieggio']
+coordinazione: DEBUG: ITALIC not properly closed on the same line at ['coordinazione'] parsing coordinazione/???/?????? / ???
+fluor/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['fluor']
+anadiplosi: DEBUG: ITALIC not properly closed on the same line at ['anadiplosi'] parsing anadiplosi/???/?????? / ???
+agua/Spagnolo/Etimologia / Derivazione: DEBUG: Unknown section: Note at ['agua']
+mina/Tataro di Crimea/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['mina']
+fosfor/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['fosfor']
+fagiolino/Italiano/Sostantivo: DEBUG: Unknown section: See also at ['fagiolino']
+pula/Romanian/Sostantivo: DEBUG: Unknown section: Usage notes at ['pula']
+pula/Tswana/Pronuncia: DEBUG: Unknown section: Homophones at ['pula']
+anastrofe: DEBUG: ITALIC not properly closed on the same line at ['anastrofe'] parsing anastrofe/???/?????? / ???
+mina/Livonian: DEBUG: Unknown section: Personal pronoun at ['mina']
+frans/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['frans']
+madreperlato/Italiano/Aggettivo: DEBUG: Unknown section: Related terms at ['madreperlato']
+w: DEBUG: HTML tag <p> not properly closed at ['w'] parsing w/??????
+started on line 6, detected on line 7
+penna: DEBUG: ITALIC not properly closed on the same line at ['penna'] parsing penna/???/?????? / ???
+intero: DEBUG: ITALIC not properly closed on the same line at ['intero'] parsing intero/???/?????? / ???
+w/Polacco/Preposizione: DEBUG: Unknown section: Esempio at ['w']
+Polska/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['Polska']
+gadolin/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['gadolin']
+infido: DEBUG: ITALIC not properly closed on the same line at ['infido'] parsing infido/???/?????? / ???
+bramire: DEBUG: ITALIC not properly closed on the same line at ['bramire'] parsing bramire/???/?????? / ???
+gal/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['gal']
+uno/Italiano/Varianti: DEBUG: Unknown section: Declinazione at ['uno']
+achter: DEBUG: ITALIC not properly closed on the same line at ['achter'] parsing achter/???/?????? / ???
+immateriale: DEBUG: ITALIC not properly closed on the same line at ['immateriale'] parsing immateriale/???/?????? / ???
+gorgonzola: DEBUG: ITALIC not properly closed on the same line at ['gorgonzola'] parsing gorgonzola/???/?????? / ???
+german/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['german']
+glin/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['glin']
+iconoclasta: DEBUG: ITALIC not properly closed on the same line at ['iconoclasta'] parsing iconoclasta/???/?????? / ???
+seta/Inglese/Sostantivo: DEBUG: Unknown section: Anagrams at ['seta']
+seta/Faroese/Sostantivo: DEBUG: Unknown section: Verb at ['seta']
+hafn/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['hafn']
+јод/Macedone/Sostantivo: DEBUG: Unknown section: Esempio at ['јод']
+conclusion: DEBUG: ITALIC not properly closed on the same line at ['conclusion'] parsing conclusion/???/?????? / ???
+consumista/Italiano/Sostantivo: DEBUG: Unknown section: Related terms at ['consumista']
+ind/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ind']
+banda: DEBUG: ITALIC not properly closed on the same line at ['banda'] parsing banda/???/?????? / ???
+ipnotizzare: DEBUG: ITALIC not properly closed on the same line at ['ipnotizzare'] parsing ipnotizzare/???/?????? / ???
+uno/Veneto/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['uno']
+seconda: DEBUG: ITALIC not properly closed on the same line at ['seconda'] parsing seconda/???/?????? / ???
+Galeazzo: DEBUG: ITALIC not properly closed on the same line at ['Galeazzo'] parsing Galeazzo/???/?????? / ???
+iryd/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['iryd']
+iterb/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['iterb']
+archeologia: DEBUG: ITALIC not properly closed on the same line at ['archeologia'] parsing archeologia/???/?????? / ???
+itr/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['itr']
+fama/Chickasaw/Verbo: DEBUG: Unknown section: Related terms at ['fama']
+puntaspilli/Italiano/Sostantivo: DEBUG: Unknown section: Alternative spellings at ['puntaspilli']
+Aerostatik: DEBUG: ITALIC not properly closed on the same line at ['Aerostatik'] parsing Aerostatik/???/?????? / ???
+sembrare: DEBUG: ITALIC not properly closed on the same line at ['sembrare'] parsing sembrare/???/?????? / ???
+ille/Latino/Aggettivo: DEBUG: Unknown section: Desinenza at ['ille']
+ego/Latino/Parole derivate: DEBUG: Unknown section: Discendenti in altre lingue at ['ego']
+pinta/Indonesian/Sostantivo: DEBUG: Unknown section: Verb at ['pinta']
+Affäre/Tedesco/Sostantivo: DEBUG: Unknown section: Falsi amici at ['Affäre']
+kadm/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['kadm']
+kobalt/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['kobalt']
+Criseide: DEBUG: ITALIC not properly closed on the same line at ['Criseide'] parsing Criseide/???/?????? / ???
+Dia/Irlandese/Pronuncia: DEBUG: Unknown section: Declinazione at ['Dia']
+Dia/Irlandese/Pronuncia: DEBUG: Unknown section: Espressioni derivate at ['Dia']
+Dia/Irlandese/Pronuncia: DEBUG: Unknown section: Fonti at ['Dia']
+presso/Italiano/Traduzione: DEBUG: Unknown section: See also at ['presso']
+krypton/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['krypton']
+emme/Finnish/Verbo: DEBUG: Unknown section: Conjugation at ['emme']
+emme/Finnish/Verbo: DEBUG: Unknown section: Usage notes at ['emme']
+krzem/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['krzem']
+formico/Latin/Etimologia / Derivazione: DEBUG: Unknown section: Intransitive verb at ['formico']
+formico/Latin/Etimologia / Derivazione: DEBUG: Unknown section: Derived terms at ['formico']
+tun/Tedesco: DEBUG: Unknown section: Coniugazione at ['tun']
+prubbecetà/Napoletano/Sostantivo: DEBUG: Unknown section: Fraseologia at ['prubbecetà']
+tumefare: DEBUG: ITALIC not properly closed on the same line at ['tumefare'] parsing tumefare/???/?????? / ???
+fanello/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['fanello']
+pura/Indonesian/Sostantivo: DEBUG: Unknown section: Synonym at ['pura']
+ksenon/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['ksenon']
+nocivo/Spagnolo/Aggettivo: DEBUG: Unknown section: See also at ['nocivo']
+lantan/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['lantan']
+puri/Italiano/Traduzione: DEBUG: Unknown section: Alternative spellings at ['puri']
+puri/Finnish: DEBUG: Unknown section: Verb at ['puri']
+cagnatota/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['cagnatota']
+nitratazione/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['nitratazione']
+verkaufen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['verkaufen']
+rimando/Spanish: DEBUG: Unknown section: Verb at ['rimando']
+minuto/Spagnolo/Sostantivo: DEBUG: Unknown section: See also at ['minuto']
+mammema/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['mammema']
+일/Coreano/Aggettivo numerale: DEBUG: Unknown section: Usanza at ['일']
+soreta/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['soreta']
+mire/Italiano/Pronuncia: DEBUG: Unknown section: Etimologia 1 at ['mire']
+mire/Italiano/Parole derivate: DEBUG: Unknown section: Translations at ['mire']
+mire/Italiano/Parole derivate: DEBUG: Unknown section: Verb at ['mire']
+mire/Italiano/Parole derivate: DEBUG: Unknown section: Etimologia 2 at ['mire']
+soreda/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['soreda']
+mire/Italiano/Sostantivo: DEBUG: Unknown section: Anagrammi at ['mire']
+kuća/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['kuća']
+pateto/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['pateto']
+frateto/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['frateto']
+creator: DEBUG: ITALIC not properly closed on the same line at ['creator'] parsing creator/???/?????? / ???
+lorens/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['lorens']
+lutet/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['lutet']
+vigilanza: DEBUG: ITALIC not properly closed on the same line at ['vigilanza'] parsing vigilanza/???/?????? / ???
+mieszkać/Polacco/Verbo: DEBUG: Unknown section: Esempio at ['mieszkać']
+mire/Ungherese/Etimologia / Derivazione: DEBUG: Unknown section: Pronoun at ['mire']
+ovvero: DEBUG: no corresponding start tag found for </ref> at ['ovvero'] parsing ovvero/???/??????
+quanta/Inglese/Sostantivo: DEBUG: Unknown section: Antonym at ['quanta']
+macchinale: DEBUG: ITALIC not properly closed on the same line at ['macchinale'] parsing macchinale/???/?????? / ???
+oquichtli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['oquichtli']
+bagno: DEBUG: ITALIC not properly closed on the same line at ['bagno'] parsing bagno/???/?????? / ???
+qualora/Italiano/Congiunzione: DEBUG: Unknown section: Note sull'utilizzo at ['qualora']
+anticonformistica: DEBUG: BOLD not properly closed on the same line at ['anticonformistica'] parsing anticonformistica/???/??? ???
+meitner/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['meitner']
+sta c'o penziero/Napoletano: DEBUG: Unknown section: Frase verbale at ["sta c'o penziero"]
+invasive/Inglese/Aggettivo: DEBUG: Unknown section: Translations at ['invasive']
+esaustivo: DEBUG: ITALIC not properly closed on the same line at ['esaustivo'] parsing esaustivo/???/?????? / ???
+mendelew/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['mendelew']
+miedź/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['miedź']
+niente: DEBUG: ITALIC not properly closed on the same line at ['niente'] parsing niente/???/?????? / ???
+molibden/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['molibden']
+demeurer: DEBUG: ITALIC not properly closed on the same line at ['demeurer'] parsing demeurer/???/?????? / ???
+astronomo: DEBUG: ITALIC not properly closed on the same line at ['astronomo'] parsing astronomo/???/?????? / ???
+sai/Inglese/Pronuncia: DEBUG: Unknown section: Anagrams at ['sai']
+sai/Estonian/Sostantivo: DEBUG: Unknown section: Verb at ['sai']
+sai/Finnish: DEBUG: Unknown section: Verb at ['sai']
+sai/Finnish: DEBUG: Unknown section: Proper noun at ['sai']
+sai/Japanese: DEBUG: Unknown section: Romaji at ['sai']
+sai/Mandarin: DEBUG: Unknown section: Pinyin at ['sai']
+sai/Mandarin: DEBUG: Unknown section: Pinyin syllable at ['sai']
+sai/Mandarin: DEBUG: Unknown section: Usage notes at ['sai']
+mistero: DEBUG: ITALIC not properly closed on the same line at ['mistero'] parsing mistero/???/?????? / ???
+venir/Spagnolo/Verbo: DEBUG: Unknown section: Coniugazione at ['venir']
+apostrofe: DEBUG: ITALIC not properly closed on the same line at ['apostrofe'] parsing apostrofe/???/?????? / ???
+crepitate: DEBUG: ITALIC not properly closed on the same line at ['crepitate'] parsing crepitate/???/?????? / ???
+blomma/Svedese/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['blomma']
+magnanina/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['magnanina']
+cuisine: DEBUG: ITALIC not properly closed on the same line at ['cuisine'] parsing cuisine/???/?????? / ???
+respirer: DEBUG: ITALIC not properly closed on the same line at ['respirer'] parsing respirer/???/?????? / ???
+ἀ-/Greco antico/Prefisso: DEBUG: Unknown section: Esempio at ['ἀ-']
+ἀ-/Greco antico/Prefisso: DEBUG: Unknown section: Esempio at ['ἀ-']
+ἀ-/Greco antico/Prefisso: DEBUG: Unknown section: Esempio at ['ἀ-']
+maceratore/Italiano/Sostantivo: DEBUG: Unknown section: See also at ['maceratore']
+inverse/Inglese/Aggettivo: DEBUG: Unknown section: Translations at ['inverse']
+inverse/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['inverse']
+pizzicata/Italiano/Sinonimi: DEBUG: Unknown section: Verb at ['pizzicata']
+magnesia/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['magnesia']
+isoceraunica/Italiano/Traduzione: DEBUG: Unknown section: Bibliografia at ['isoceraunica']
+epilettico/Italiano/Sostantivo: DEBUG: Unknown section: Related terms at ['epilettico']
+stasofobia: DEBUG: ITALIC not properly closed on the same line at ['stasofobia'] parsing stasofobia/???/?????? / ???
+magia: DEBUG: ITALIC not properly closed on the same line at ['magia'] parsing magia/???/?????? / ???
+zeta/Spagnolo/Pronuncia: DEBUG: Unknown section: Omofoni at ['zeta']
+èsar/Veneto/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['èsar']
+novizza: DEBUG: ITALIC not properly closed on the same line at ['novizza'] parsing novizza/???/?????? / ???
+pizzicato/Italiano/Pronuncia: DEBUG: Unknown section: Antonyms at ['pizzicato']
+pizzicato/Italiano/Pronuncia: DEBUG: Unknown section: Translations at ['pizzicato']
+novizzo: DEBUG: ITALIC not properly closed on the same line at ['novizzo'] parsing novizzo/???/?????? / ???
+dentario: DEBUG: ITALIC not properly closed on the same line at ['dentario'] parsing dentario/???/?????? / ???
+motivate/Italiano/Aggettivo, forma flessa: DEBUG: Unknown section: Transitive verb at ['motivate']
+motivate/Italiano/Aggettivo, forma flessa: DEBUG: Unknown section: Translations at ['motivate']
+salicilato/Italiano/Sostantivo: DEBUG: Unknown section: Derivd terms at ['salicilato']
+italský/Ceco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['italský']
+noviso: DEBUG: ITALIC not properly closed on the same line at ['noviso'] parsing noviso/???/?????? / ???
+susta: DEBUG: ITALIC not properly closed on the same line at ['susta'] parsing susta/???/?????? / ???
+stipulare: DEBUG: ITALIC not properly closed on the same line at ['stipulare'] parsing stipulare/???/?????? / ???
+sputter/Inglese/Verbo: DEBUG: Unknown section: Voci simili at ['sputter']
+cuocere: DEBUG: ITALIC not properly closed on the same line at ['cuocere'] parsing cuocere/???/?????? / ???
+favorito/Spagnolo/Aggettivo: DEBUG: Unknown section: See also at ['favorito']
+albánský/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['albánský']
+salmi/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['salmi']
+salmi/Inglese/Sostantivo: DEBUG: Unknown section: Related terms at ['salmi']
+salmi/Finnish/Sostantivo: DEBUG: Unknown section: Anagrams at ['salmi']
+我/Cinese/Etimologia / Derivazione: DEBUG: Unknown section: Forma antica at ['我']
+crapapelada: DEBUG: ITALIC not properly closed on the same line at ['crapapelada'] parsing crapapelada/???/??? ??? e ???
+我/Cinese/Termini correlati: DEBUG: Unknown section: Pronomi Personali Cinesi: at ['我']
+assolvere: DEBUG: ITALIC not properly closed on the same line at ['assolvere'] parsing assolvere/???/?????? / ???
+media/Inglese/Sostantivo: DEBUG: Unknown section: Usage notes at ['media']
+media/Inglese/Sostantivo: DEBUG: Unknown section: Usage notes at ['media']
+media/Inglese/Parole derivate: DEBUG: Unknown section: Translations at ['media']
+media/Esperanto/Sinonimi: DEBUG: Unknown section: Verb at ['media']
+media/Esperanto/Sinonimi: DEBUG: Unknown section: Related terms at ['media']
+我/Giapponese/Pronome possessivo: DEBUG: Unknown section: Composti at ['我']
+conhecimento: DEBUG: ITALIC not properly closed on the same line at ['conhecimento'] parsing conhecimento/???/?????? / ???
+procella: DEBUG: ITALIC not properly closed on the same line at ['procella'] parsing procella/???/?????? / ???
+comunicare: DEBUG: ITALIC not properly closed on the same line at ['comunicare'] parsing comunicare/???/?????? / ???
+ascí/Napoletano/Verbo: DEBUG: Unknown section: Coniugazione at ['ascí']
+mammama/Napoletano: DEBUG: Unknown section: Sostantivo possessivo at ['mammama']
+rasa/Swedish: DEBUG: Unknown section: Verb at ['rasa']
+stupire: DEBUG: ITALIC not properly closed on the same line at ['stupire'] parsing stupire/???/?????? / ???
+attendere: DEBUG: ITALIC not properly closed on the same line at ['attendere'] parsing attendere/???/?????? / ???
+omonimia: DEBUG: BOLD not properly closed on the same line at ['omonimia'] parsing omonimia/???/??? ???
+leben/Tedesco/Contrari: DEBUG: Unknown section: Coniugazione at ['leben']
+macrocita/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['macrocita']
+malamente/Spagnolo: DEBUG: Unknown section: Etimologia at ['malamente']
+malamente/Spagnolo: DEBUG: Unknown section: Parte grammaticale at ['malamente']
+malamente/Spagnolo/Avverbio: DEBUG: Unknown section: Significato at ['malamente']
+irregolare: DEBUG: ITALIC not properly closed on the same line at ['irregolare'] parsing irregolare/???/?????? / ???
+erre/Hungarian/Etimologia / Derivazione: DEBUG: Unknown section: Pronoun at ['erre']
+risarella/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['risarella']
+rassegnare: DEBUG: ITALIC not properly closed on the same line at ['rassegnare'] parsing rassegnare/???/?????? / ???
+poire: DEBUG: ITALIC not properly closed on the same line at ['poire'] parsing poire/???/?????? / ???
+vallata/Finlandese/Pronuncia: DEBUG: Unknown section: Verb at ['vallata']
+proclama/Spanish: DEBUG: Unknown section: Verb at ['proclama']
+slava/Serbian/Sostantivo: DEBUG: Unknown section: Cyrillic spelling at ['slava']
+мост/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['мост']
+petit-déjeuner: DEBUG: ITALIC not properly closed on the same line at ['petit-déjeuner'] parsing petit-déjeuner/???/?????? / ???
+macrodontia/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['macrodontia']
+gehen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['gehen']
+mleko/Serbo/Sostantivo: DEBUG: Unknown section: In alfabeto cirillico at ['mleko']
+virgolettato/Italiano/Sostantivo: DEBUG: Unknown section: Related terms at ['virgolettato']
+млеко/Serbo/Sostantivo: DEBUG: Unknown section: In alfabeto latino at ['млеко']
+geniale: DEBUG: ITALIC not properly closed on the same line at ['geniale'] parsing geniale/???/?????? / ???
+progressive/Inglese/Aggettivo: DEBUG: Unknown section: Translations at ['progressive']
+progressive/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['progressive']
+farcire: DEBUG: ITALIC not properly closed on the same line at ['farcire'] parsing farcire/???/?????? / ???
+musivo: DEBUG: ITALIC not properly closed on the same line at ['musivo'] parsing musivo/???/?????? / ???
+insipiente: DEBUG: ITALIC not properly closed on the same line at ['insipiente'] parsing insipiente/???/?????? / ???
+j/Italiano/Lettera: DEBUG: Unknown section: Esempi at ['j']
+j/Italiano/Lettera: DEBUG: Unknown section: Uso passato at ['j']
+caduto: DEBUG: no corresponding start tag found for </small> at ['caduto'] parsing caduto/???/?????? / ???
+inverso: DEBUG: ITALIC not properly closed on the same line at ['inverso'] parsing inverso/???/?????? / ???
+sociologico/Italiano/Etimologia / Derivazione: DEBUG: Unknown section: Derived terms at ['sociologico']
+forza: DEBUG: no corresponding start tag found for </span> at ['forza'] parsing forza/???/??? ??? ???
+sforzare: DEBUG: no corresponding start tag found for </span> at ['sforzare'] parsing sforzare/???/??? ??? ???
+inno: DEBUG: ITALIC not properly closed on the same line at ['inno'] parsing inno/???/?????? / ???
+macroglossia/Inglese/Sostantivo: DEBUG: Unknown section: Translations at ['macroglossia']
+werden/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['werden']
+czternaście/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['czternaście']
+anglický/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['anglický']
+czterdzieści/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['czterdzieści']
+condiscendere: DEBUG: ITALIC not properly closed on the same line at ['condiscendere'] parsing condiscendere/???/?????? ???
+dziewiętnaście/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['dziewiętnaście']
+dwadzieścia/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['dwadzieścia']
+n: DEBUG: HTML tag <p> not properly closed at ['n'] parsing n/???/??????
+started on line 15, detected on line 16
+arabský/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['arabský']
+kommen/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['kommen']
+dwieście/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['dwieście']
+s'adonner: DEBUG: ITALIC not properly closed on the same line at ["s'adonner"] parsing s'adonner/???/?????? / ???
+bretagniska/Svedese/Sostantivo: DEBUG: Unknown section: Sinonimo at ['bretagniska']
+ulceroso/Spagnolo/Aggettivo: DEBUG: Unknown section: Related terms at ['ulceroso']
+bretagnska/Svedese/Sostantivo: DEBUG: Unknown section: Sinonimo at ['bretagnska']
+arménský/Ceco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['arménský']
+q: DEBUG: HTML tag <p> not properly closed at ['q'] parsing q/???/??????
+started on line 33, detected on line 34
+singen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['singen']
+variente/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['variente']
+ha: DEBUG: ITALIC not properly closed on the same line at ['ha'] parsing ha/???/?????? / ???
+генерал/Serbo/Sostantivo: DEBUG: Unknown section: In alfabeto latino at ['генерал']
+vandalismo: DEBUG: ITALIC not properly closed on the same line at ['vandalismo'] parsing vandalismo/???/?????? / ???
+sola/Norwegian: DEBUG: Unknown section: Noun form at ['sola']
+impune/Romanian/Verbo: DEBUG: Unknown section: Related terms at ['impune']
+mercantile/Inglese/Aggettivo: DEBUG: Unknown section: Translations at ['mercantile']
+ciabattino: DEBUG: ITALIC not properly closed on the same line at ['ciabattino'] parsing ciabattino/???/?????? / ???
+macula/Inglese: DEBUG: Unknown section: Translations at ['macula']
+solfara/Italiano/Sostantivo: DEBUG: Unknown section: See also at ['solfara']
+baskický/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['baskický']
+hindský/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['hindský']
+oncologo: DEBUG: ITALIC not properly closed on the same line at ['oncologo'] parsing oncologo/???/?????? / ???
+madiere: DEBUG: ITALIC not properly closed on the same line at ['madiere'] parsing madiere/???/?????? / ???
+zona/Latino/Sostantivo: DEBUG: Unknown section: Pronuncia alternativa at ['zona']
+templare/Spanish: DEBUG: Unknown section: Verb at ['templare']
+piovoso: DEBUG: ITALIC not properly closed on the same line at ['piovoso'] parsing piovoso/???/?????? / ???
+noga/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['noga']
+u: DEBUG: HTML tag <p> not properly closed at ['u'] parsing u/???/??????
+started on line 73, detected on line 74
+cuna/Spagnolo/Sillabazione: DEBUG: Unknown section: Vedere anche at ['cuna']
+lacedemone: DEBUG: ITALIC not properly closed on the same line at ['lacedemone'] parsing lacedemone/???/?????? / ???
+sterile/Inglese/Sinonimi: DEBUG: Unknown section: Related terms at ['sterile']
+拴住: DEBUG: ITALIC not properly closed on the same line at ['拴住'] parsing 拴住/???/?????? / ???
+kurz/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['kurz']
+spreken/Olandese/Pronuncia: DEBUG: Unknown section: Coniugazione at ['spreken']
+ipopion: DEBUG: ITALIC not properly closed on the same line at ['ipopion'] parsing ipopion/???/?????? / ???
+acchiappá/Napoletano/Verbo: DEBUG: Unknown section: Coniugazione at ['acchiappá']
+dusk/Inglese/Pronuncia: DEBUG: Unknown section: Esempio at ['dusk']
+klein/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['klein']
+schwer/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['schwer']
+avé/Napoletano/Verbo: DEBUG: Unknown section: Coniugazione at ['avé']
+fare la fica/Italiano/Varianti: DEBUG: Unknown section: Coniugazione at ['fare la fica']
+sud/Serbian/Sostantivo: DEBUG: Unknown section: Cyrillic spelling at ['sud']
+solo/Spagnolo/Aggettivo: DEBUG: Unknown section: See also at ['solo']
+cupo: DEBUG: ITALIC not properly closed on the same line at ['cupo'] parsing cupo/???/?????? / ???
+ordinario/Spanish/Aggettivo: DEBUG: Unknown section: Related terms at ['ordinario']
+svobodný/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['svobodný']
+seelenverwandt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['seelenverwandt']
+z: DEBUG: HTML tag <p> not properly closed at ['z'] parsing z/???/??? ???
+started on line 25, detected on line 54
+aurum/Latino: DEBUG: Unknown section: Declinazione at ['aurum']
+Schuhplattler: DEBUG: ITALIC not properly closed on the same line at ['Schuhplattler'] parsing Schuhplattler/???/?????? / ???
+anemone: DEBUG: ITALIC not properly closed on the same line at ['anemone'] parsing anemone/???/?????? / ???
+levante: DEBUG: ITALIC not properly closed on the same line at ['levante'] parsing levante/???/?????? / ???
+cywilny/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['cywilny']
+indigente: DEBUG: ITALIC not properly closed on the same line at ['indigente'] parsing indigente/???/?????? / ???
+drukarnia/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['drukarnia']
+tó/Navajo/Sostantivo: DEBUG: Unknown section: Declinazione at ['tó']
+termometro: DEBUG: ITALIC not properly closed on the same line at ['termometro'] parsing termometro/???/?????? / ???
+etanolato/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['etanolato']
+etanolato/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['etanolato']
+occaso/Italiano/Termini correlati: DEBUG: Unknown section: correlati etimologici at ['occaso']
+occaso/Italiano/Termini correlati: DEBUG: Unknown section: correlati logici at ['occaso']
+jutro/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['jutro']
+え/Giapponese: DEBUG: Unknown section: Carattere Hiragana at ['え']
+küssen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['küssen']
+glottotecnica: DEBUG: ITALIC not properly closed on the same line at ['glottotecnica'] parsing glottotecnica/???/?????? / ???
+mestichino/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['mestichino']
+vulvovaginale/Italiano/Aggettivo: DEBUG: Unknown section: Related terms at ['vulvovaginale']
+perestrojka: DEBUG: ITALIC not properly closed on the same line at ['perestrojka'] parsing perestrojka/???/?????? / ???
+sterben/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['sterben']
+petrello/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['petrello']
+metanolato/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['metanolato']
+metanolato/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['metanolato']
+zebrato/Italiano/Aggettivo: DEBUG: Unknown section: Related terms at ['zebrato']
+giacenza: DEBUG: ITALIC not properly closed on the same line at ['giacenza'] parsing giacenza/???/??? ??? e ???
+weryfikować/Polacco/Sinonimi: DEBUG: Unknown section: Esempio at ['weryfikować']
+volante/Portoghese: DEBUG: Unknown section: Vedi anche at ['volante']
+lapidea: DEBUG: ITALIC not properly closed on the same line at ['lapidea'] parsing lapidea/???/??? ???
+czas/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['czas']
+riskovat: DEBUG: ITALIC not properly closed on the same line at ['riskovat'] parsing riskovat/???/?????? / ???
+metilato/Italiano/Sostantivo: DEBUG: Unknown section: Derived terms at ['metilato']
+metilato/Italiano/Sostantivo: DEBUG: Unknown section: Synonyms at ['metilato']
+pratico: DEBUG: ITALIC not properly closed on the same line at ['pratico'] parsing pratico/???/?????? / ???
+assenzio: DEBUG: ITALIC not properly closed on the same line at ['assenzio'] parsing assenzio/???/?????? / ???
+sluiten/Olandese/Pronuncia: DEBUG: Unknown section: Coniugazione at ['sluiten']
+originario: DEBUG: ITALIC not properly closed on the same line at ['originario'] parsing originario/???/?????? / ???
+wärmebeständig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['wärmebeständig']
+seno/Serbo/Etimologia / Derivazione: DEBUG: Unknown section: Grafia cirillica at ['seno']
+acérrimo/Portoghese/Pronuncia: DEBUG: Unknown section: Brasile at ['acérrimo']
+acérrimo/Portoghese/Pronuncia: DEBUG: Unknown section: Portogallo at ['acérrimo']
+perzona/Napoletano/Sillabazione: DEBUG: Unknown section: Verzioni at ['perzona']
+validare/Spanish: DEBUG: Unknown section: Verb at ['validare']
+perzòna/Napoletano/Sillabazione: DEBUG: Unknown section: Verzioni at ['perzòna']
+көке/Kazako/Sillabazione: DEBUG: Unknown section: nell' alfabeto latino at ['көке']
+ab antiquo/Latino/Pronuncia: DEBUG: Unknown section: Esempio at ['ab antiquo']
+prestar/Italiano/Verbo: DEBUG: Unknown section: References at ['prestar']
+prestar/Spagnolo: DEBUG: Unknown section: Transitive verb at ['prestar']
+prestar/Spagnolo: DEBUG: Unknown section: Related terms at ['prestar']
+amplificare: DEBUG: ITALIC not properly closed on the same line at ['amplificare'] parsing amplificare/???/?????? / ???
+אנו: DEBUG: HTML tag <small> not properly closed at ['אנו'] parsing אנו/???/??????
+started on line 5, detected on line 6
+studený/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['studený']
+planina/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['planina']
+Ave: DEBUG: no corresponding start tag found for </ref> at ['Ave'] parsing Ave/???/??????
+аз: DEBUG: HTML tag <small> not properly closed at ['аз'] parsing аз/???/??????
+started on line 5, detected on line 6
+rassegnazione: DEBUG: ITALIC not properly closed on the same line at ['rassegnazione'] parsing rassegnazione/???/?????? / ???
+sexy: DEBUG: ITALIC not properly closed on the same line at ['sexy'] parsing sexy/???/?????? / ???
+ogniqualvolta: DEBUG: ITALIC not properly closed on the same line at ['ogniqualvolta'] parsing ogniqualvolta/???/?????? / ???
+politura: DEBUG: ITALIC not properly closed on the same line at ['politura'] parsing politura/???/?????? / ???
+pargolo: DEBUG: ITALIC not properly closed on the same line at ['pargolo'] parsing pargolo/???/?????? / ???
+voltolino/Italiano/Etimologia / Derivazione: DEBUG: Unknown section: Derived terms at ['voltolino']
+V/Latino/Lettera: DEBUG: Unknown section: Numero cardinale at ['V']
+pisarz/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['pisarz']
+ululato/Spanish/Sostantivo: DEBUG: Unknown section: Related terms at ['ululato']
+olografo: DEBUG: ITALIC not properly closed on the same line at ['olografo'] parsing olografo/???/?????? / ???
+dwa/Polacco/Aggettivo numerale: DEBUG: Unknown section: Esempio at ['dwa']
+ridotto/Italiano/Traduzione: DEBUG: Unknown section: Etymology at ['ridotto']
+trzy/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['trzy']
+pięć/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['pięć']
+مَن: DEBUG: HTML tag <small> not properly closed at ['مَن'] parsing مَن/???/??????
+started on line 5, detected on line 6
+godzina/Polacco/Sostantivo: DEBUG: Unknown section: Esempio at ['godzina']
+siedem/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['siedem']
+osiem/Polacco/Termini correlati: DEBUG: Unknown section: Esempio at ['osiem']
+eccidio: DEBUG: ITALIC not properly closed on the same line at ['eccidio'] parsing eccidio/???/?????? / ???
+يَوم: DEBUG: HTML tag <small> not properly closed at ['يَوم'] parsing يَوم/???/??????
+started on line 5, detected on line 6
+tacheometro: DEBUG: ITALIC not properly closed on the same line at ['tacheometro'] parsing tacheometro/???/?????? / ???
+wirtschaftsfeindlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['wirtschaftsfeindlich']
+tralatizio: DEBUG: ITALIC not properly closed on the same line at ['tralatizio'] parsing tralatizio/???/?????? / ???
+obéir: DEBUG: ITALIC not properly closed on the same line at ['obéir'] parsing obéir/???/?????? / ???
+discanto: DEBUG: ITALIC not properly closed on the same line at ['discanto'] parsing discanto/???/?????? / ???
+мы: DEBUG: HTML tag <small> not properly closed at ['мы'] parsing мы/???/??????
+started on line 5, detected on line 6
+capriolo: DEBUG: ITALIC not properly closed on the same line at ['capriolo'] parsing capriolo/???/?????? / ???
+solerte: DEBUG: ITALIC not properly closed on the same line at ['solerte'] parsing solerte/???/??????
+bitch: DEBUG: ITALIC not properly closed on the same line at ['bitch'] parsing bitch/???/?????? / ???
+ту: DEBUG: HTML tag <small> not properly closed at ['ту'] parsing ту/???/??????
+started on line 5, detected on line 6
+immarcescibili: DEBUG: ITALIC not properly closed on the same line at ['immarcescibili'] parsing immarcescibili/???/??? ???
+нога/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['нога']
+јутро/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['јутро']
+být/Ceco/Verbo: DEBUG: HTML tag <div> not properly closed at ['být'] parsing být
+started on line 1, detected on line 88
+планина/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['планина']
+cras/Sardo/Varianti: DEBUG: Unknown section: Modi di dire e proverbi at ['cras']
+cras/Sardo/Varianti: DEBUG: Unknown section: Etimologia at ['cras']
+cras/Sardo/Termini correlati: DEBUG: Unknown section: Bibliografia at ['cras']
+caicco: DEBUG: ITALIC not properly closed on the same line at ['caicco'] parsing caicco/???/?????? / ???
+гора/Serbo/Sostantivo: DEBUG: Unknown section: Declinazione at ['гора']
+protiústavní/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['protiústavní']
+neústavní/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['neústavní']
+cor/Latino: DEBUG: Unknown section: Declinazione at ['cor']
+cor/Latino/Termini correlati: DEBUG: Unknown section: Discendenti at ['cor']
+国/Giapponese/Pronuncia: DEBUG: Unknown section: Uso at ['国']
+cronotassi: DEBUG: ITALIC not properly closed on the same line at ['cronotassi'] parsing cronotassi/???/?????? / ???
+2026-10-29 09:42:41,516 INFO:   ... 1/760538 pages (0.0%) processed, 5092:53:14 remaining
+殆ど/Giapponese/Avverbio: DEBUG: Unknown section: Nota at ['殆ど']
+pneumoconiosi: DEBUG: ITALIC not properly closed on the same line at ['pneumoconiosi'] parsing pneumoconiosi/???/?????? / ???
+istogenesi: DEBUG: ITALIC not properly closed on the same line at ['istogenesi'] parsing istogenesi/???/?????? / ???
+fotilo: DEBUG: ITALIC not properly closed on the same line at ['fotilo'] parsing fotilo/???/?????? / ???
+avere voce in capitolo: DEBUG: HTML tag <noinclude> not properly closed at ['avere voce in capitolo'] parsing avere voce in capitolo/???/Note / Riferimenti
+started on line 13, detected on line 13
+2026-10-29 09:42:42,516 INFO:   ... 2950/760538 pages (0.4%) processed, 01:47:27 remaining
+digeribilità/Italiano/Sostantivo: DEBUG: Unknown section: Antonym at ['digeribilità']
+Faschismus: DEBUG: ITALIC not properly closed on the same line at ['Faschismus'] parsing Faschismus/???/?????? / ???
+onnipresenza: DEBUG: ITALIC not properly closed on the same line at ['onnipresenza'] parsing onnipresenza/???/?????? / ???
+umurundi: DEBUG: ITALIC not properly closed on the same line at ['umurundi'] parsing umurundi/???/??????
+dobrý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['dobrý']
+piosenka/Polacco/Sostantivo: DEBUG: Unknown section: Pronunzia at ['piosenka']
+helfen/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['helfen']
+verständlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['verständlich']
+emungere: DEBUG: ITALIC not properly closed on the same line at ['emungere'] parsing emungere/???/?????? / ???
+ardea: DEBUG: BOLD not properly closed on the same line at ['ardea'] parsing ardea/???/??? ???
+おいしい/Giapponese/Aggettivo: DEBUG: Unknown section: Nota at ['おいしい']
+まずい/Giapponese/Aggettivo: DEBUG: Unknown section: Nota at ['まずい']
+verstehen/Tedesco/Termini correlati: DEBUG: Unknown section: Declinazione at ['verstehen']
+2026-10-29 09:42:43,516 INFO:   ... 7758/760538 pages (1.0%) processed, 00:42:13 remaining
+τσάϊ/Greco/Pronuncia: DEBUG: Unknown section: Vedi anche at ['τσάϊ']
+oloturia: DEBUG: ITALIC not properly closed on the same line at ['oloturia'] parsing oloturia/???/?????? / ???
+tricheco: DEBUG: ITALIC not properly closed on the same line at ['tricheco'] parsing tricheco/???/?????? / ???
+Kristnaska Paĉjo: DEBUG: ITALIC not properly closed on the same line at ['Kristnaska Paĉjo'] parsing Kristnaska Paĉjo/???/?????? / ???
+fenachistoscopio: DEBUG: ITALIC not properly closed on the same line at ['fenachistoscopio'] parsing fenachistoscopio/???/?????? / ???
+distendersi: DEBUG: ITALIC not properly closed on the same line at ['distendersi'] parsing distendersi/???/?????? / ???
+すぎる/Giapponese/Pronuncia: DEBUG: Unknown section: Uso at ['すぎる']
+isocora: DEBUG: ITALIC not properly closed on the same line at ['isocora'] parsing isocora/???/?????? / ???
+isocoro: DEBUG: ITALIC not properly closed on the same line at ['isocoro'] parsing isocoro/???/?????? / ???
+2026-10-29 09:42:44,516 INFO:   ... 15891/760538 pages (2.1%) processed, 00:21:10 remaining
+indefesso: DEBUG: ITALIC not properly closed on the same line at ['indefesso'] parsing indefesso/???/?????? / ???
+squamato: DEBUG: ITALIC not properly closed on the same line at ['squamato'] parsing squamato/???/?????? / ???
+squamati: DEBUG: ITALIC not properly closed on the same line at ['squamati'] parsing squamati/???/?????? / ???
+perineo: DEBUG: ITALIC not properly closed on the same line at ['perineo'] parsing perineo/???/?????? / ???
+ながら/Giapponese/Suffisso: DEBUG: Unknown section: Uso at ['ながら']
+Werder/Tedesco/Parole derivate: DEBUG: Unknown section: Toponimi at ['Werder']
+Werder/Tedesco/Parole derivate: DEBUG: Unknown section: Altro at ['Werder']
+autogeno: DEBUG: ITALIC not properly closed on the same line at ['autogeno'] parsing autogeno/???/?????? / ???
+sbrasare: DEBUG: ITALIC not properly closed on the same line at ['sbrasare'] parsing sbrasare/???/?????? / ???
+bruttare: DEBUG: ITALIC not properly closed on the same line at ['bruttare'] parsing bruttare/???/??????
+assalimento: DEBUG: ITALIC not properly closed on the same line at ['assalimento'] parsing assalimento/???/?????? / ???
+serbevole: DEBUG: ITALIC not properly closed on the same line at ['serbevole'] parsing serbevole/???/?????? / ???
+geografico: DEBUG: ITALIC not properly closed on the same line at ['geografico'] parsing geografico/???/?????? / ???
+eleiva/Etrusco/Sostantivo: DEBUG: Unknown section: Declinazione at ['eleiva']
+balla: DEBUG: ITALIC not properly closed on the same line at ['balla'] parsing balla/???/?????? / ???
+munt/Lombardo/Termini correlati: DEBUG: Unknown section: Omofoni at ['munt']
+sceverare: DEBUG: no corresponding start tag found for </ref> at ['sceverare'] parsing sceverare/???/??????
+Bambin: DEBUG: ITALIC not properly closed on the same line at ['Bambin'] parsing Bambin/???/?????? / ???
+sceverare/Italiano/Verbo: DEBUG: no corresponding start tag found for </ref> at ['sceverare'] parsing sceverare
+mund/Lombardo/Varianti: DEBUG: Unknown section: Omofoni at ['mund']
+bisemico: DEBUG: ITALIC not properly closed on the same line at ['bisemico'] parsing bisemico/???/?????? / ???
+porcino di halloween: DEBUG: ITALIC not properly closed on the same line at ['porcino di halloween'] parsing porcino di halloween/???/?????? / ???
+cinnamon: DEBUG: ITALIC not properly closed on the same line at ['cinnamon'] parsing cinnamon/???/?????? / ???
+2026-10-29 09:42:47,214 INFO:   ... 21628/760538 pages (2.8%) processed, 00:16:58 remaining
+audioleso: DEBUG: BOLD not properly closed on the same line at ['audioleso'] parsing audioleso/???/??? ???
+obtorto collo: DEBUG: ITALIC not properly closed on the same line at ['obtorto collo'] parsing obtorto collo/???/?????? / ???
+julklapp: DEBUG: ITALIC not properly closed on the same line at ['julklapp'] parsing julklapp/???/?????? / ???
+gonfalone: DEBUG: ITALIC not properly closed on the same line at ['gonfalone'] parsing gonfalone/???/?????? / ???
+calli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['calli']
+2026-10-29 09:42:48,214 INFO:   ... 32446/760538 pages (4.3%) processed, 00:11:31 remaining
+krajní/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['krajní']
+mandracchio: DEBUG: ITALIC not properly closed on the same line at ['mandracchio'] parsing mandracchio/???/?????? / ???
+onninamente: DEBUG: ITALIC not properly closed on the same line at ['onninamente'] parsing onninamente/???/?????? / ???
+essente: DEBUG: BOLD not properly closed on the same line at ['essente'] parsing essente/???/??? ???
+ciapin: DEBUG: ITALIC not properly closed on the same line at ['ciapin'] parsing ciapin/???/Note / Riferimenti
+mel/Latino/Sostantivo: DEBUG: Unknown section: Etimologia at ['mel']
+gandula: DEBUG: ITALIC not properly closed on the same line at ['gandula'] parsing gandula/???/?????? / ???
+poiesi: DEBUG: ITALIC not properly closed on the same line at ['poiesi'] parsing poiesi/???/?????? / ???
+ciecierzyca: DEBUG: ITALIC not properly closed on the same line at ['ciecierzyca'] parsing ciecierzyca/???/??????
+arpia: DEBUG: ITALIC not properly closed on the same line at ['arpia'] parsing arpia/???/?????? / ???
+ecclesiaste: DEBUG: ITALIC not properly closed on the same line at ['ecclesiaste'] parsing ecclesiaste/???/?????? / ???
+adozione: DEBUG: ITALIC not properly closed on the same line at ['adozione'] parsing adozione/???/??? ??? e ???
+sguagnì: DEBUG: ITALIC not properly closed on the same line at ['sguagnì'] parsing sguagnì/???/Note / Riferimenti
+spagato: DEBUG: ITALIC not properly closed on the same line at ['spagato'] parsing spagato/???/?????? / ???
+olimpiade: DEBUG: ITALIC not properly closed on the same line at ['olimpiade'] parsing olimpiade/???/?????? / ???
+pantera: DEBUG: ITALIC not properly closed on the same line at ['pantera'] parsing pantera/???/?????? / ???
+croissant: DEBUG: ITALIC not properly closed on the same line at ['croissant'] parsing croissant/???/?????? / ???
+obrigado: DEBUG: ITALIC not properly closed on the same line at ['obrigado'] parsing obrigado/???/?????? / ???
+assegno: DEBUG: ITALIC not properly closed on the same line at ['assegno'] parsing assegno/???/?????? / ???
+asola: DEBUG: ITALIC not properly closed on the same line at ['asola'] parsing asola/???/?????? / ???
+girovago: DEBUG: ITALIC not properly closed on the same line at ['girovago'] parsing girovago/???/?????? / ???
+DNS: DEBUG: ITALIC not properly closed on the same line at ['DNS'] parsing DNS/???/?????? / ???
+falcastro: DEBUG: ITALIC not properly closed on the same line at ['falcastro'] parsing falcastro/???/?????? / ???
+manganello: DEBUG: ITALIC not properly closed on the same line at ['manganello'] parsing manganello/???/?????? / ???
+stereoscopia: DEBUG: ITALIC not properly closed on the same line at ['stereoscopia'] parsing stereoscopia/???/?????? / ???
+profana/Italiano/Sostantivo: DEBUG: Unknown section: Verb at ['profana']
+profana/Spanish: DEBUG: Unknown section: Verb at ['profana']
+cinabro: DEBUG: ITALIC not properly closed on the same line at ['cinabro'] parsing cinabro/???/?????? / ???
+eh/Italiano/Etimologia / Derivazione: DEBUG: Unknown section: Falsi amici at ['eh']
+xochitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Ulteriori informazioni at ['xochitl']
+refettorio: DEBUG: ITALIC not properly closed on the same line at ['refettorio'] parsing refettorio/???/?????? / ???
+applicazione: DEBUG: ITALIC not properly closed on the same line at ['applicazione'] parsing applicazione/???/?????? / ???
+itterico: DEBUG: ITALIC not properly closed on the same line at ['itterico'] parsing itterico/???/?????? / ???
+bizzoso: DEBUG: ITALIC not properly closed on the same line at ['bizzoso'] parsing bizzoso/???/??????
+decabrista: DEBUG: ITALIC not properly closed on the same line at ['decabrista'] parsing decabrista/???/?????? / ???
+accentuazione: DEBUG: ITALIC not properly closed on the same line at ['accentuazione'] parsing accentuazione/???/?????? / ???
+sporgere: DEBUG: ITALIC not properly closed on the same line at ['sporgere'] parsing sporgere/???/?????? / ???
+feluca: DEBUG: ITALIC not properly closed on the same line at ['feluca'] parsing feluca/???/?????? / ???
+basista: DEBUG: ITALIC not properly closed on the same line at ['basista'] parsing basista/???/?????? / ???
+chaperon: DEBUG: ITALIC not properly closed on the same line at ['chaperon'] parsing chaperon/???/?????? / ???
+sciarada: DEBUG: ITALIC not properly closed on the same line at ['sciarada'] parsing sciarada/???/?????? / ???
+cimpanzé: DEBUG: ITALIC not properly closed on the same line at ['cimpanzé'] parsing cimpanzé/???/?????? / ???
+otre/Italiano/Pronuncia: DEBUG: Unknown section: Anagrammmi at ['otre']
+fulminare: DEBUG: ITALIC not properly closed on the same line at ['fulminare'] parsing fulminare/???/?????? / ???
+pannocchia: DEBUG: ITALIC not properly closed on the same line at ['pannocchia'] parsing pannocchia/???/?????? / ???
+frotta: DEBUG: ITALIC not properly closed on the same line at ['frotta'] parsing frotta/???/?????? / ???
+cow-boy: DEBUG: ITALIC not properly closed on the same line at ['cow-boy'] parsing cow-boy/???/?????? / ???
+ileo: DEBUG: ITALIC not properly closed on the same line at ['ileo'] parsing ileo/???/?????? / ???
+apparato: DEBUG: ITALIC not properly closed on the same line at ['apparato'] parsing apparato/???/?????? / ???
+radiare: DEBUG: ITALIC not properly closed on the same line at ['radiare'] parsing radiare/???/?????? / ???
+ontano: DEBUG: ITALIC not properly closed on the same line at ['ontano'] parsing ontano/???/?????? / ???
+commemoro: DEBUG: ITALIC not properly closed on the same line at ['commemoro'] parsing commemoro/???/?????? / ???
+deflagro: DEBUG: ITALIC not properly closed on the same line at ['deflagro'] parsing deflagro/???/?????? / ???
+consobrino: DEBUG: ITALIC not properly closed on the same line at ['consobrino'] parsing consobrino/???/?????? / ???
+大胆/Giapponese/Aggettivo: DEBUG: Unknown section: Composti at ['大胆']
+asado: DEBUG: ITALIC not properly closed on the same line at ['asado'] parsing asado/???/?????? / ???
+大阪/Giapponese: DEBUG: Unknown section: Forma Alternativa at ['大阪']
+大阪/Giapponese/Nome proprio: DEBUG: Unknown section: Composti at ['大阪']
+anormale: DEBUG: ITALIC not properly closed on the same line at ['anormale'] parsing anormale/???/?????? / ???
+baratro: DEBUG: ITALIC not properly closed on the same line at ['baratro'] parsing baratro/???/?????? / ???
+阪/Giapponese/Pronuncia: DEBUG: Unknown section: Composti at ['阪']
+胆/Giapponese/Sostantivo: DEBUG: Unknown section: Composti at ['胆']
+たん/Giapponese/Suffisso: DEBUG: Unknown section: Lettura dei Kanji at ['たん']
+たん/Giapponese/Suffisso: DEBUG: Unknown section: Lettura On di: at ['たん']
+emerodromo: DEBUG: ITALIC not properly closed on the same line at ['emerodromo'] parsing emerodromo/???/?????? / ???
+ortotteri: DEBUG: ITALIC not properly closed on the same line at ['ortotteri'] parsing ortotteri/???/?????? / ???
+iddio: DEBUG: no corresponding start tag found for </ref> at ['iddio'] parsing iddio/???/?????? / ???
+iddio: DEBUG: ITALIC not properly closed on the same line at ['iddio'] parsing iddio/???/?????? / ???
+bèrlafüs/Lombardo/Pronuncia: DEBUG: Unknown section: Nota at ['bèrlafüs']
+לינגוה/Giudeo-spagnolo/Parole derivate: DEBUG: Unknown section: Ortografia alternativa at ['לינגוה']
+atl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['atl']
+sarchiatura/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['sarchiatura']
+BRICS/Italiano/Termini correlati: DEBUG: Unknown section: Altri progetti at ['BRICS']
+Appennini/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['Appennini']
+orchestrazione/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['orchestrazione']
+salina/Inglese/Sinonimi: DEBUG: Unknown section: Altri progetti at ['salina']
+invaiatura/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['invaiatura']
+mal di mare/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['mal di mare']
+catacomba/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['catacomba']
+unicellulare/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['unicellulare']
+trema/Bretone/Sinonimi: DEBUG: Unknown section: Declinazioni at ['trema']
+velatura/Latino/Etimologia / Derivazione: DEBUG: Unknown section: Altri progetti at ['velatura']
+cesena/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['cesena']
+infanticidio: DEBUG: ITALIC not properly closed on the same line at ['infanticidio'] parsing infanticidio/???/?????? / ???
+2026-10-29 09:43:16,880 INFO:   ... 38601/760538 pages (5.1%) processed, 00:18:32 remaining
+2026-10-29 09:43:17,881 INFO:   ... 43806/760538 pages (5.8%) processed, 00:16:29 remaining
+2026-10-29 09:43:18,885 INFO:   ... 45427/760538 pages (6.0%) processed, 00:16:07 remaining
+2026-10-29 09:43:19,881 INFO:   ... 48430/760538 pages (6.4%) processed, 00:15:18 remaining
+2026-10-29 09:43:20,882 INFO:   ... 62472/760538 pages (8.2%) processed, 00:11:49 remaining
+coronamento/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['coronamento']
+2026-10-29 09:43:21,885 INFO:   ... 74880/760538 pages (9.8%) processed, 00:09:50 remaining
+2026-10-29 09:43:22,886 INFO:   ... 83698/760538 pages (11.0%) processed, 00:08:49 remaining
+2026-10-29 09:43:23,886 INFO:   ... 92108/760538 pages (12.1%) processed, 00:08:02 remaining
+sedimentazione/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['sedimentazione']
+2026-10-29 09:43:24,887 INFO:   ... 97848/760538 pages (12.9%) processed, 00:07:37 remaining
+etimologizzante/Italiano/Traduzione: DEBUG: Unknown section: Referenze at ['etimologizzante']
+etimologizzato/Italiano/Traduzione: DEBUG: Unknown section: Referenze at ['etimologizzato']
+2026-10-29 09:43:28,340 INFO:   ... 102965/760538 pages (13.5%) processed, 00:07:32 remaining
+etimologizzate/Italiano/Traduzione: DEBUG: Unknown section: Referenze at ['etimologizzate']
+2026-10-29 09:43:29,340 INFO:   ... 118375/760538 pages (15.6%) processed, 00:06:30 remaining
+2026-10-29 09:43:30,340 INFO:   ... 137573/760538 pages (18.1%) processed, 00:05:30 remaining
+2026-10-29 09:43:31,340 INFO:   ... 156921/760538 pages (20.6%) processed, 00:04:44 remaining
+dottrina/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['dottrina']
+2026-10-29 09:43:32,340 INFO:   ... 175353/760538 pages (23.1%) processed, 00:04:10 remaining
+2026-10-29 09:43:33,340 INFO:   ... 190982/760538 pages (25.1%) processed, 00:03:46 remaining
+acatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['acatl']
+2026-10-29 09:43:34,341 INFO:   ... 204567/760538 pages (26.9%) processed, 00:03:29 remaining
+2026-10-29 09:43:35,341 INFO:   ... 217474/760538 pages (28.6%) processed, 00:03:14 remaining
+correlazione: DEBUG: ITALIC not properly closed on the same line at ['correlazione'] parsing correlazione/???/?????? / ???
+2026-10-29 09:43:36,341 INFO:   ... 229543/760538 pages (30.2%) processed, 00:03:02 remaining
+2026-10-29 09:43:37,341 INFO:   ... 239795/760538 pages (31.5%) processed, 00:02:53 remaining
+2026-10-29 09:43:38,341 INFO:   ... 249636/760538 pages (32.8%) processed, 00:02:45 remaining
+2026-10-29 09:43:40,513 INFO:   ... 254650/760538 pages (33.5%) processed, 00:02:45 remaining
+2026-10-29 09:43:41,513 INFO:   ... 271942/760538 pages (35.8%) processed, 00:02:31 remaining
+2026-10-29 09:43:42,513 INFO:   ... 293046/760538 pages (38.5%) processed, 00:02:15 remaining
+2026-10-29 09:43:43,514 INFO:   ... 312809/760538 pages (41.1%) processed, 00:02:03 remaining
+2026-10-29 09:43:44,514 INFO:   ... 326843/760538 pages (43.0%) processed, 00:01:55 remaining
+2026-10-29 09:43:45,827 INFO:   ... 331762/760538 pages (43.6%) processed, 00:01:54 remaining
+2026-10-29 09:43:46,865 INFO:   ... 345001/760538 pages (45.4%) processed, 00:01:47 remaining
+eye-liner: DEBUG: ITALIC not properly closed on the same line at ['eye-liner'] parsing eye-liner/???/?????? / ???
+Eltern/Tedesco/Parole derivate: DEBUG: Unknown section: Note d'uso at ['Eltern']
+2026-10-29 09:43:47,920 INFO:   ... 354001/760538 pages (46.5%) processed, 00:01:43 remaining
+neogene: DEBUG: BOLD not properly closed on the same line at ['neogene'] parsing neogene/???/??? ???
+ある: DEBUG: ITALIC not properly closed on the same line at ['ある'] parsing ある/???/?????? / ???
+aggiramento: DEBUG: ITALIC not properly closed on the same line at ['aggiramento'] parsing aggiramento/???/?????? / ???
+enigmatico: DEBUG: ITALIC not properly closed on the same line at ['enigmatico'] parsing enigmatico/???/?????? / ???
+wahrscheinlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['wahrscheinlich']
+2026-10-29 09:43:48,920 INFO:   ... 356686/760538 pages (46.9%) processed, 00:01:43 remaining
+dinaro: DEBUG: ITALIC not properly closed on the same line at ['dinaro'] parsing dinaro/???/?????? / ???
+dilapidare: DEBUG: ITALIC not properly closed on the same line at ['dilapidare'] parsing dilapidare/???/?????? / ???
+imiter: DEBUG: ITALIC not properly closed on the same line at ['imiter'] parsing imiter/???/?????? / ???
+cutinizzazione: DEBUG: ITALIC not properly closed on the same line at ['cutinizzazione'] parsing cutinizzazione/???/?????? / ???
+gagliardo: DEBUG: ITALIC not properly closed on the same line at ['gagliardo'] parsing gagliardo/???/?????? / ???
+trigliceride: DEBUG: ITALIC not properly closed on the same line at ['trigliceride'] parsing trigliceride/???/?????? / ???
+peccato originale: DEBUG: ITALIC not properly closed on the same line at ['peccato originale'] parsing peccato originale/???/?????? / ???
+novela/Portoghese/Pronuncia: DEBUG: Unknown section: Lemmi correlati at ['novela']
+arbeiten/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['arbeiten']
+pitagorico: DEBUG: ITALIC not properly closed on the same line at ['pitagorico'] parsing pitagorico/???/?????? / ???
+tamponare: DEBUG: ITALIC not properly closed on the same line at ['tamponare'] parsing tamponare/???/?????? / ???
+2026-10-29 09:43:49,920 INFO:   ... 365956/760538 pages (48.1%) processed, 00:01:39 remaining
+nacatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['nacatl']
+presocratico: DEBUG: html tag </timeline> not allowed in WikiText at ['presocratico'] parsing presocratico/Tavola cronologica dei principali presocratici
+presocratico: DEBUG: no corresponding start tag found for </timeline> at ['presocratico'] parsing presocratico/Tavola cronologica dei principali presocratici
+eliotropio: DEBUG: ITALIC not properly closed on the same line at ['eliotropio'] parsing eliotropio/???/?????? / ???
+perquisire: DEBUG: ITALIC not properly closed on the same line at ['perquisire'] parsing perquisire/???/?????? / ???
+duschen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['duschen']
+2026-10-29 09:43:51,077 INFO:   ... 369501/760538 pages (48.6%) processed, 00:01:39 remaining
+cullare: DEBUG: ITALIC not properly closed on the same line at ['cullare'] parsing cullare/???/?????? / ???
+recesso: DEBUG: ITALIC not properly closed on the same line at ['recesso'] parsing recesso/???/?????? / ???
+romans/Francese/Aggettivo: DEBUG: Unknown section: Anagrammi at ['romans']
+romans/Svedese/Sostantivo: DEBUG: Unknown section: Declinazioni at ['romans']
+romans/Fonti: DEBUG: Unknown section: Francese at ['romans']
+romans/Fonti: DEBUG: Unknown section: Svedese at ['romans']
+spensierato: DEBUG: ITALIC not properly closed on the same line at ['spensierato'] parsing spensierato/???/?????? / ???
+choléra: DEBUG: ITALIC not properly closed on the same line at ['choléra'] parsing choléra/???/?????? / ???
+scioperare: DEBUG: ITALIC not properly closed on the same line at ['scioperare'] parsing scioperare/???/?????? / ???
+richtig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['richtig']
+traumatico: DEBUG: ITALIC not properly closed on the same line at ['traumatico'] parsing traumatico/???/?????? / ???
+incriminare: DEBUG: ITALIC not properly closed on the same line at ['incriminare'] parsing incriminare/???/?????? / ???
+iposcenio: DEBUG: ITALIC not properly closed on the same line at ['iposcenio'] parsing iposcenio/???/?????? / ???
+regnare: DEBUG: ITALIC not properly closed on the same line at ['regnare'] parsing regnare/???/?????? / ???
+clarifier: DEBUG: ITALIC not properly closed on the same line at ['clarifier'] parsing clarifier/???/?????? / ???
+2026-10-29 09:43:52,562 INFO:   ... 370401/760538 pages (48.7%) processed, 00:01:40 remaining
+forziere: DEBUG: ITALIC not properly closed on the same line at ['forziere'] parsing forziere/???/?????? / ???
+antispastico: DEBUG: ITALIC not properly closed on the same line at ['antispastico'] parsing antispastico/???/?????? / ???
+cateterismo: DEBUG: ITALIC not properly closed on the same line at ['cateterismo'] parsing cateterismo/???/?????? / ???
+sionismo: DEBUG: ITALIC not properly closed on the same line at ['sionismo'] parsing sionismo/???/?????? / ???
+congratulation: DEBUG: ITALIC not properly closed on the same line at ['congratulation'] parsing congratulation/???/?????? / ???
+pancreatografia: DEBUG: ITALIC not properly closed on the same line at ['pancreatografia'] parsing pancreatografia/???/?????? / ???
+espatriare: DEBUG: ITALIC not properly closed on the same line at ['espatriare'] parsing espatriare/???/?????? / ???
+scialorrea: DEBUG: ITALIC not properly closed on the same line at ['scialorrea'] parsing scialorrea/???/?????? / ???
+anastomosi: DEBUG: BOLD not properly closed on the same line at ['anastomosi'] parsing anastomosi/???/??? ???
+catoblepa: DEBUG: BOLD not properly closed on the same line at ['catoblepa'] parsing catoblepa/???/??? ???
+isto-: DEBUG: ITALIC not properly closed on the same line at ['isto-'] parsing isto-/???/?????? / ???
+sonico: DEBUG: ITALIC not properly closed on the same line at ['sonico'] parsing sonico/???/?????? / ???
+disobbedire: DEBUG: ITALIC not properly closed on the same line at ['disobbedire'] parsing disobbedire/???/?????? / ???
+peonia: DEBUG: ITALIC not properly closed on the same line at ['peonia'] parsing peonia/???/?????? / ???
+consorteria: DEBUG: ITALIC not properly closed on the same line at ['consorteria'] parsing consorteria/???/?????? / ???
+antico provenzale/Italiano/Traduzione: DEBUG: Unknown section: Altri progetti at ['antico provenzale']
+iconostasi: DEBUG: BOLD not properly closed on the same line at ['iconostasi'] parsing iconostasi/???/??? ???
+bebè: DEBUG: ITALIC not properly closed on the same line at ['bebè'] parsing bebè/???/?????? / ???
+supermarket: DEBUG: ITALIC not properly closed on the same line at ['supermarket'] parsing supermarket/???/?????? / ???
+lubrificazione: DEBUG: ITALIC not properly closed on the same line at ['lubrificazione'] parsing lubrificazione/???/?????? / ???
+semigrasso: DEBUG: ITALIC not properly closed on the same line at ['semigrasso'] parsing semigrasso/???/?????? / ???
+Atene: DEBUG: ITALIC not properly closed on the same line at ['Atene'] parsing Atene/???/?????? / ???
+Bruceploitation/Inglese/Etimologia / Derivazione: DEBUG: Unknown section: Altri progetti at ['Bruceploitation']
+2026-10-29 09:43:56,914 INFO:   ... 376001/760538 pages (49.4%) processed, 00:01:41 remaining
+razionalista: DEBUG: ITALIC not properly closed on the same line at ['razionalista'] parsing razionalista/???/?????? / ???
+jezero/Croato/Parole derivate: DEBUG: Unknown section: Declinazione at ['jezero']
+penuria: DEBUG: ITALIC not properly closed on the same line at ['penuria'] parsing penuria/???/?????? / ???
+monsonico: DEBUG: ITALIC not properly closed on the same line at ['monsonico'] parsing monsonico/???/?????? / ???
+condensare: DEBUG: ITALIC not properly closed on the same line at ['condensare'] parsing condensare/???/?????? / ???
+zapad/Croato/Termini correlati: DEBUG: Unknown section: Declinazione at ['zapad']
+ingessare: DEBUG: ITALIC not properly closed on the same line at ['ingessare'] parsing ingessare/???/?????? / ???
+łibá/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łibá']
+mescolanza: DEBUG: ITALIC not properly closed on the same line at ['mescolanza'] parsing mescolanza/???/?????? / ???
+łizhin/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łizhin']
+naalnish/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['naalnish']
+naalnish/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Temi at ['naalnish']
+níłchʼi/Navajo/Sostantivo: DEBUG: Unknown section: Declinazione at ['níłchʼi']
+yíchʼííh/Navajo/Verbo: DEBUG: Unknown section: Declinazione at ['yíchʼííh']
+yíchʼííh/Navajo/Verbo: DEBUG: Unknown section: Temi at ['yíchʼííh']
+congruente/Interlingua/Sinonimi: DEBUG: Unknown section: sinonimi at ['congruente']
+congruente/Spagnolo/Sinonimi: DEBUG: Unknown section: sinonimi at ['congruente']
+deformare: DEBUG: ITALIC not properly closed on the same line at ['deformare'] parsing deformare/???/?????? / ???
+łį́į́ʼ/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łį́į́ʼ']
+teorizzare: DEBUG: ITALIC not properly closed on the same line at ['teorizzare'] parsing teorizzare/???/?????? / ???
+गुरु/Sanscrito: DEBUG: Unknown section: Etimologia at ['गुरु']
+गुरु/Sanscrito/Sostantivo: DEBUG: Unknown section: Declinazione at ['गुरु']
+गुरु/Sanscrito/Sostantivo: DEBUG: Unknown section: Significato at ['गुरु']
+impositivo: DEBUG: ITALIC not properly closed on the same line at ['impositivo'] parsing impositivo/???/?????? / ???
+2026-10-29 09:43:59,524 INFO:   ... 377501/760538 pages (49.6%) processed, 00:01:43 remaining
+föhn: DEBUG: ITALIC not properly closed on the same line at ['föhn'] parsing föhn/???/?????? / ???
+tzontecomatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tzontecomatl']
+piombaggine: DEBUG: ITALIC not properly closed on the same line at ['piombaggine'] parsing piombaggine/???/?????? / ???
+pōctli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['pōctli']
+popōchtli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['popōchtli']
+mongoloide: DEBUG: ITALIC not properly closed on the same line at ['mongoloide'] parsing mongoloide/???/?????? / ???
+radiocomandare: DEBUG: ITALIC not properly closed on the same line at ['radiocomandare'] parsing radiocomandare/???/?????? / ???
+akʼis/Navajo/Sostantivo: DEBUG: Unknown section: Declinazione at ['akʼis']
+tzontli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tzontli']
+Redentore: DEBUG: ITALIC not properly closed on the same line at ['Redentore'] parsing Redentore/???/?????? / ???
+patos: DEBUG: ITALIC not properly closed on the same line at ['patos'] parsing patos/???/?????? / ???
+tecomatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tecomatl']
+comatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['comatl']
+malfido: DEBUG: ITALIC not properly closed on the same line at ['malfido'] parsing malfido/???/?????? / ???
+cōmitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['cōmitl']
+miliziano: DEBUG: ITALIC not properly closed on the same line at ['miliziano'] parsing miliziano/???/?????? / ???
+tlantli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tlantli']
+bipedismo: DEBUG: ITALIC not properly closed on the same line at ['bipedismo'] parsing bipedismo/???
+istok/Croato/Termini correlati: DEBUG: Unknown section: Declinazione at ['istok']
+buonanotte al secchio: DEBUG: html tag </poem> not allowed in WikiText at ['buonanotte al secchio'] parsing buonanotte al secchio/???/?????? / ???
+buonanotte al secchio: DEBUG: no corresponding start tag found for </poem> at ['buonanotte al secchio'] parsing buonanotte al secchio/???/?????? / ???
+2026-10-29 09:44:00,524 INFO:   ... 384754/760538 pages (50.6%) processed, 00:01:40 remaining
+viverra: DEBUG: ITALIC not properly closed on the same line at ['viverra'] parsing viverra/???/?????? / ???
+yáʼátʼééh/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['yáʼátʼééh']
+omogeneità: DEBUG: ITALIC not properly closed on the same line at ['omogeneità'] parsing omogeneità/???/?????? / ???
+saad/Navajo/Sostantivo: DEBUG: Unknown section: Declinazione at ['saad']
+mirmecofagide: DEBUG: ITALIC not properly closed on the same line at ['mirmecofagide'] parsing mirmecofagide/???/?????? / ???
+2026-10-29 09:44:01,524 INFO:   ... 390758/760538 pages (51.4%) processed, 00:01:38 remaining
+arcaicità: DEBUG: ITALIC not properly closed on the same line at ['arcaicità'] parsing arcaicità/???/?????? / ???
+māitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['māitl']
+māitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Ulteriori informazioni at ['māitl']
+cuahuitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['cuahuitl']
+belê/Curdo/Sinonimi: DEBUG: Unknown section: Antonimi at ['belê']
+nizhóní/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['nizhóní']
+tlaxcalli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tlaxcalli']
+ehuatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['ehuatl']
+preplatonico: DEBUG: ITALIC not properly closed on the same line at ['preplatonico'] parsing preplatonico/???/?????? / ???
+ācitlālin/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['ācitlālin']
+colcosiano: DEBUG: ITALIC not properly closed on the same line at ['colcosiano'] parsing colcosiano/???/?????? / ???
+łichííʼ/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łichííʼ']
+łitso/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łitso']
+Assunzione di Maria: DEBUG: ITALIC not properly closed on the same line at ['Assunzione di Maria'] parsing Assunzione di Maria/???/?????? / ???
+mecatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['mecatl']
+Mariä Himmelfahrt: DEBUG: ITALIC not properly closed on the same line at ['Mariä Himmelfahrt'] parsing Mariä Himmelfahrt/???/?????? / ???
+tetl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tetl']
+łigai/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['łigai']
+tēuctli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tēuctli']
+tēuctli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Ulteriori informazioni at ['tēuctli']
+Miomorfi: DEBUG: ITALIC not properly closed on the same line at ['Miomorfi'] parsing Miomorfi/???/?????? / ???
+tēcpan/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tēcpan']
+tēcpancalli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tēcpancalli']
+2026-10-29 09:44:03,173 INFO:   ... 391501/760538 pages (51.5%) processed, 00:01:39 remaining
+demoralizzare: DEBUG: ITALIC not properly closed on the same line at ['demoralizzare'] parsing demoralizzare/???/?????? / ???
+dootłʼizh/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['dootłʼizh']
+tlācatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['tlācatl']
+aerolito: DEBUG: BOLD not properly closed on the same line at ['aerolito'] parsing aerolito/???/??? ???
+vigilare: DEBUG: ITALIC not properly closed on the same line at ['vigilare'] parsing vigilare/???/?????? / ???
+ricompensare: DEBUG: ITALIC not properly closed on the same line at ['ricompensare'] parsing ricompensare/???/?????? / ???
+omitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['omitl']
+-in: DEBUG: html tag </categorytree> not allowed in WikiText at ['-in'] parsing -in/???/??? ??? ???
+-in: DEBUG: no corresponding start tag found for </categorytree> at ['-in'] parsing -in/???/??? ??? ???
+anatide: DEBUG: ITALIC not properly closed on the same line at ['anatide'] parsing anatide/???/?????? / ???
+attendre: DEBUG: ITALIC not properly closed on the same line at ['attendre'] parsing attendre/???/??????
+-tzin: DEBUG: html tag </categorytree> not allowed in WikiText at ['-tzin'] parsing -tzin/???/??? ??? ???
+-tzin: DEBUG: no corresponding start tag found for </categorytree> at ['-tzin'] parsing -tzin/???/??? ??? ???
+sjever/Croato/Termini correlati: DEBUG: Unknown section: Declinazione at ['sjever']
+discobolo: DEBUG: ITALIC not properly closed on the same line at ['discobolo'] parsing discobolo/???/?????? / ???
+Ocotona: DEBUG: ITALIC not properly closed on the same line at ['Ocotona'] parsing Ocotona/???/?????? / ???
+yishtłizh/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['yishtłizh']
+tvrdý/Ceco/Proverbi e modi di dire: DEBUG: Unknown section: Declinazione at ['tvrdý']
+hózhǫ́/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['hózhǫ́']
+Tarsioidei: DEBUG: BOLD not properly closed on the same line at ['Tarsioidei'] parsing Tarsioidei/???/??? ???
+minuzzare: DEBUG: ITALIC not properly closed on the same line at ['minuzzare'] parsing minuzzare/???/?????? / ???
+-pīl: DEBUG: html tag </categorytree> not allowed in WikiText at ['-pīl'] parsing -pīl/???/??? ??? ???
+-pīl: DEBUG: no corresponding start tag found for </categorytree> at ['-pīl'] parsing -pīl/???/??? ??? ???
+abderita: DEBUG: ITALIC not properly closed on the same line at ['abderita'] parsing abderita/???/?????? / ???
+rifarsi: DEBUG: ITALIC not properly closed on the same line at ['rifarsi'] parsing rifarsi/???/??? ???
+illetterato: DEBUG: ITALIC not properly closed on the same line at ['illetterato'] parsing illetterato/???/?????? / ???
+Z/Latino/Etimologia / Derivazione: DEBUG: Unknown section: Scrittura at ['Z']
+Palinuridi: DEBUG: ITALIC not properly closed on the same line at ['Palinuridi'] parsing Palinuridi/???/?????? / ???
+diłhił/Navajo/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['diłhił']
+feoficee/Italiano: DEBUG: Unknown section: Sostantivo Femminile Plurale at ['feoficee']
+avventuriero: DEBUG: ITALIC not properly closed on the same line at ['avventuriero'] parsing avventuriero/???/?????? / ???
+Dé/Irlandese/Pronuncia: DEBUG: Unknown section: Espressione derivata at ['Dé']
+completamento: DEBUG: ITALIC not properly closed on the same line at ['completamento'] parsing completamento/???/?????? / ???
+autogoal: DEBUG: ITALIC not properly closed on the same line at ['autogoal'] parsing autogoal/???/?????? / ???
+onice: DEBUG: ITALIC not properly closed on the same line at ['onice'] parsing onice/???/?????? / ???
+Crocodilidi: DEBUG: ITALIC not properly closed on the same line at ['Crocodilidi'] parsing Crocodilidi/???/?????? / ???
+marà: DEBUG: ITALIC not properly closed on the same line at ['marà'] parsing marà/???/?????? / ???
+reclutare: DEBUG: ITALIC not properly closed on the same line at ['reclutare'] parsing reclutare/???/?????? / ???
+dalmatico: DEBUG: ITALIC not properly closed on the same line at ['dalmatico'] parsing dalmatico/???/?????? / ???
+buriner: DEBUG: ITALIC not properly closed on the same line at ['buriner'] parsing buriner/???/?????? / ???
+conuro: DEBUG: ITALIC not properly closed on the same line at ['conuro'] parsing conuro/???/?????? / ???
+overschaduwen/Olandese/Pronuncia: DEBUG: Unknown section: Coniugazione at ['overschaduwen']
+pasdaran: DEBUG: ITALIC not properly closed on the same line at ['pasdaran'] parsing pasdaran/???/?????? / ???
+Urodeli: DEBUG: ITALIC not properly closed on the same line at ['Urodeli'] parsing Urodeli/???/?????? / ???
+conmemoro: DEBUG: ITALIC not properly closed on the same line at ['conmemoro'] parsing conmemoro/???/?????? / ???
+stagirita: DEBUG: ITALIC not properly closed on the same line at ['stagirita'] parsing stagirita/???/?????? / ???
+2026-10-29 09:44:11,809 INFO:   ... 391801/760538 pages (51.5%) processed, 00:01:47 remaining
+brillant: DEBUG: ITALIC not properly closed on the same line at ['brillant'] parsing brillant/???/?????? / ???
+2026-10-29 09:44:12,820 INFO:   ... 396799/760538 pages (52.2%) processed, 00:01:45 remaining
+2026-10-29 09:44:13,820 INFO:   ... 406493/760538 pages (53.4%) processed, 00:01:41 remaining
+2026-10-29 09:44:15,607 INFO:   ... 410660/760538 pages (54.0%) processed, 00:01:40 remaining
+bellunese: DEBUG: BOLD not properly closed on the same line at ['bellunese'] parsing bellunese/???/??? ???
+2026-10-29 09:44:16,612 INFO:   ... 419622/760538 pages (55.2%) processed, 00:01:36 remaining
+2026-10-29 09:44:17,612 INFO:   ... 428891/760538 pages (56.4%) processed, 00:01:32 remaining
+2026-10-29 09:44:18,612 INFO:   ... 438678/760538 pages (57.7%) processed, 00:01:28 remaining
+2026-10-29 09:44:19,615 INFO:   ... 448110/760538 pages (58.9%) processed, 00:01:25 remaining
+amerindo: DEBUG: ITALIC not properly closed on the same line at ['amerindo'] parsing amerindo/???/?????? / ???
+Afanitteri: DEBUG: ITALIC not properly closed on the same line at ['Afanitteri'] parsing Afanitteri/???/?????? / ???
+Mallofagi: DEBUG: ITALIC not properly closed on the same line at ['Mallofagi'] parsing Mallofagi/???/?????? / ???
+sifone: DEBUG: ITALIC not properly closed on the same line at ['sifone'] parsing sifone/???/?????? / ???
+2026-10-29 09:44:21,480 INFO:   ... 454018/760538 pages (59.7%) processed, 00:01:23 remaining
+chilenisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['chilenisch']
+bolivianisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['bolivianisch']
+吾/Cinese/Etimologia / Derivazione: DEBUG: Unknown section: Forma antica at ['吾']
+吾/Cinese/Termini correlati: DEBUG: Unknown section: Pronomi Personali Cinesi: at ['吾']
+2026-10-29 09:44:22,480 INFO:   ... 465782/760538 pages (61.2%) processed, 00:01:19 remaining
+arabisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['arabisch']
+吾/Giapponese/Pronome possessivo: DEBUG: Unknown section: Composti at ['吾']
+Dermatteri: DEBUG: ITALIC not properly closed on the same line at ['Dermatteri'] parsing Dermatteri/???/?????? / ???
+crisantemo: DEBUG: ITALIC not properly closed on the same line at ['crisantemo'] parsing crisantemo/???/?????? / ???
+gant/Bretone/Varianti: DEBUG: Unknown section: Declinazioni at ['gant']
+ukrainisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['ukrainisch']
+-tzintli: DEBUG: html tag </categorytree> not allowed in WikiText at ['-tzintli'] parsing -tzintli/???/??? ??? ???
+-tzintli: DEBUG: no corresponding start tag found for </categorytree> at ['-tzintli'] parsing -tzintli/???/??? ??? ???
+ゑ/Giapponese: DEBUG: Unknown section: Hiragana at ['ゑ']
+ゑ/Giapponese: DEBUG: Unknown section: Kanji che usavano ゑ (Kyūjitai e Shinjitai) at ['ゑ']
+sinostosi: DEBUG: ITALIC not properly closed on the same line at ['sinostosi'] parsing sinostosi/???/?????? / ???
+finnisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['finnisch']
+eresiarca: DEBUG: ITALIC not properly closed on the same line at ['eresiarca'] parsing eresiarca/???/?????? / ???
+ecuadorianisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['ecuadorianisch']
+kolumbianisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['kolumbianisch']
+cihuatl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['cihuatl']
+nochtli/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['nochtli']
+cuaitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Declinazione at ['cuaitl']
+cuaitl/Nahuatl classico/Sostantivo: DEBUG: Unknown section: Ulteriori informazioni at ['cuaitl']
+öffentlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['öffentlich']
+argentinisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['argentinisch']
+2026-10-29 09:44:25,196 INFO:   ... 474401/760538 pages (62.4%) processed, 00:01:17 remaining
+-isto: DEBUG: ITALIC not properly closed on the same line at ['-isto'] parsing -isto/???/?????? / ???
+ヲ/Giapponese: DEBUG: Unknown section: Carattere Katakana at ['ヲ']
+ヲ/Giapponese/Etimologia / Derivazione: DEBUG: Unknown section: Scrittura at ['ヲ']
+heilig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['heilig']
+astronomisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['astronomisch']
+anedda/Creolo giamaicano/Aggettivo: DEBUG: Unknown section: Esempio at ['anedda']
+lehren/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['lehren']
+われ/Giapponese/Etimologia / Derivazione: DEBUG: Unknown section: Kanji associati at ['われ']
+2026-10-29 09:44:26,363 INFO:   ... 476601/760538 pages (62.7%) processed, 00:01:16 remaining
+verwaltungstechnisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['verwaltungstechnisch']
+sopra-: DEBUG: ITALIC not properly closed on the same line at ['sopra-'] parsing sopra-/???/?????? / ???
+を/Giapponese/Etimologia / Derivazione: DEBUG: Unknown section: Scrittura at ['を']
+mawga/Creolo giamaicano/Aggettivo: DEBUG: Unknown section: Esempio at ['mawga']
+ヰ/Giapponese: DEBUG: Unknown section: Carattere Katakana at ['ヰ']
+ヰ/Giapponese/Etimologia / Derivazione: DEBUG: Unknown section: Scrittura at ['ヰ']
+ろ/Giapponese: DEBUG: Unknown section: Hiragana at ['ろ']
+漢/Cinese/Etimologia / Derivazione: DEBUG: Unknown section: Forme storiche at ['漢']
+ヱ/Giapponese: DEBUG: Unknown section: Katakana at ['ヱ']
+satrapo: DEBUG: ITALIC not properly closed on the same line at ['satrapo'] parsing satrapo/???/?????? / ???
+jungfräulich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['jungfräulich']
+gesund/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['gesund']
+をとこ/Giapponese: DEBUG: Unknown section: Scrittura Hiragana at ['をとこ']
+Gruiformi: DEBUG: ITALIC not properly closed on the same line at ['Gruiformi'] parsing Gruiformi/???/?????? / ???
+2026-10-29 09:44:27,895 INFO:   ... 477664/760538 pages (62.8%) processed, 00:01:17 remaining
+fatigo: DEBUG: ITALIC not properly closed on the same line at ['fatigo'] parsing fatigo/???/?????? / ???
+treiben/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['treiben']
+krank/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['krank']
+forty leg/Creolo giamaicano/Sostantivo: DEBUG: Unknown section: Esempio at ['forty leg']
+Alche: DEBUG: ITALIC not properly closed on the same line at ['Alche'] parsing Alche/???/?????? / ???
+oppressivo: DEBUG: ITALIC not properly closed on the same line at ['oppressivo'] parsing oppressivo/???/?????? / ???
+ferrum/Latino: DEBUG: Unknown section: Declinazione at ['ferrum']
+ゐ/Giapponese/Etimologia / Derivazione: DEBUG: Unknown section: Scrittura at ['ゐ']
+ferrum/Latino/Parole derivate: DEBUG: Unknown section: Discendenti at ['ferrum']
+rechtlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['rechtlich']
+2026-10-29 09:44:28,898 INFO:   ... 485545/760538 pages (63.8%) processed, 00:01:14 remaining
+Tinamidi: DEBUG: ITALIC not properly closed on the same line at ['Tinamidi'] parsing Tinamidi/???/?????? / ???
+war-du/Bretone/Sinonimi: DEBUG: Unknown section: Declinazioni at ['war-du']
+Freundschaft: DEBUG: ITALIC not properly closed on the same line at ['Freundschaft'] parsing Freundschaft/???/?????? / ???
+yardie/Creolo giamaicano/Aggettivo: DEBUG: Unknown section: Esempio at ['yardie']
+sozialwissenschaftlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['sozialwissenschaftlich']
+2026-10-29 09:44:29,898 INFO:   ... 492874/760538 pages (64.8%) processed, 00:01:11 remaining
+süß/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['süß']
+Silberling: DEBUG: ITALIC not properly closed on the same line at ['Silberling'] parsing Silberling/???/?????? / ???
+flagellum/Latino/Sostantivo: DEBUG: Unknown section: Etimologia at ['flagellum']
+fenneh: DEBUG: ITALIC not properly closed on the same line at ['fenneh'] parsing fenneh/???/?????? / ???
+fenneh/Creolo giamaicano/Verbo: DEBUG: Unknown section: Esempio at ['fenneh']
+Säugling: DEBUG: ITALIC not properly closed on the same line at ['Säugling'] parsing Säugling/???/?????? / ???
+numida: DEBUG: ITALIC not properly closed on the same line at ['numida'] parsing numida/???/?????? / ???
+klingeln/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['klingeln']
+Warzenschwein: DEBUG: ITALIC not properly closed on the same line at ['Warzenschwein'] parsing Warzenschwein/???/?????? / ???
+neživotný/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['neživotný']
+arcibisnonno: DEBUG: ITALIC not properly closed on the same line at ['arcibisnonno'] parsing arcibisnonno/???/?????? / ???
+pflaumen/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['pflaumen']
+Patwa/Creolo giamaicano/Nome proprio: DEBUG: Unknown section: Esempio at ['Patwa']
+werken/Olandese/Pronuncia: DEBUG: Unknown section: Coniugazione at ['werken']
+dösen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['dösen']
+fiebern/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['fiebern']
+armselig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['armselig']
+2026-10-29 09:44:32,198 INFO:   ... 494901/760538 pages (65.1%) processed, 00:01:12 remaining
+warmherzig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['warmherzig']
+felon: DEBUG: no corresponding start tag found for </sup> at ['felon'] parsing felon/???/??????
+felon: DEBUG: no corresponding start tag found for </sup> at ['felon'] parsing felon/???/??????
+felon: DEBUG: HTML tag <sub> not properly closed at ['felon'] parsing felon/???/??????
+started on line 8, detected on line 13
+felon: DEBUG: HTML tag <sub> not properly closed at ['felon'] parsing felon/???/??????
+started on line 5, detected on line 13
+reich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['reich']
+Raknarök: DEBUG: ITALIC not properly closed on the same line at ['Raknarök'] parsing Raknarök/???/?????? / ???
+pauliciani: DEBUG: ITALIC not properly closed on the same line at ['pauliciani'] parsing pauliciani/???/?????? / ???
+Betttuch: DEBUG: ITALIC not properly closed on the same line at ['Betttuch'] parsing Betttuch/???/?????? / ???
+sobrietate/Vedi anche/Termini correlati: DEBUG: Unknown section: Referenze at ['sobrietate']
+Striptease: DEBUG: ITALIC not properly closed on the same line at ['Striptease'] parsing Striptease/???/?????? / ???
+Guttera: DEBUG: ITALIC not properly closed on the same line at ['Guttera'] parsing Guttera/???/?????? / ???
+Romam/Latino: DEBUG: Unknown section: Declinazione at ['Romam']
+brüllen/Tedesco/Contrari: DEBUG: Unknown section: Coniugazione at ['brüllen']
+Massenzahl: DEBUG: ITALIC not properly closed on the same line at ['Massenzahl'] parsing Massenzahl/???/?????? / ???
+taufen/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['taufen']
+bohren/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['bohren']
+ähnlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['ähnlich']
+peligno: DEBUG: ITALIC not properly closed on the same line at ['peligno'] parsing peligno/???/?????? / ???
+prekeh/Creolo giamaicano/Sostantivo: DEBUG: Unknown section: Esempio at ['prekeh']
+Ericacee: DEBUG: ITALIC not properly closed on the same line at ['Ericacee'] parsing Ericacee/???/?????? / ???
+biber/Vedi anche/Termini correlati: DEBUG: Unknown section: Referenze at ['biber']
+heben/Tedesco/Verbo: DEBUG: Unknown section: Coniugazione at ['heben']
+bévere/Napoletano/Verbo: DEBUG: Unknown section: Altre varianti tra i dialetti napoletani at ['bévere']
+mauern/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['mauern']
+Schönfärber: DEBUG: ITALIC not properly closed on the same line at ['Schönfärber'] parsing Schönfärber/???/?????? / ???
+Vandalismus: DEBUG: ITALIC not properly closed on the same line at ['Vandalismus'] parsing Vandalismus/???/?????? / ???
+fordern/Tedesco/Pronuncia: DEBUG: Unknown section: Coniugazione at ['fordern']
+venefico: DEBUG: ITALIC not properly closed on the same line at ['venefico'] parsing venefico/???/?????? / ???
+2026-10-29 09:44:33,198 INFO:   ... 500942/760538 pages (65.9%) processed, 00:01:10 remaining
+düngen/Tedesco/Termini correlati: DEBUG: Unknown section: Coniugazione at ['düngen']
+essbar/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['essbar']
+männlich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['männlich']
+ausschalten/Tedesco/Contrari: DEBUG: Unknown section: Coniugazione at ['ausschalten']
+Pteridofite: DEBUG: ITALIC not properly closed on the same line at ['Pteridofite'] parsing Pteridofite/???/?????? / ???
+weiblich/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['weiblich']
+manicare: DEBUG: ITALIC not properly closed on the same line at ['manicare'] parsing manicare/???/?????? / ???
+ausladen/Tedesco/Contrari: DEBUG: Unknown section: Coniugazione at ['ausladen']
+Romae/Latino: DEBUG: Unknown section: Declinazione at ['Romae']
+irascibilità: DEBUG: ITALIC not properly closed on the same line at ['irascibilità'] parsing irascibilità/???/?????? / ???
+diatomea: DEBUG: ITALIC not properly closed on the same line at ['diatomea'] parsing diatomea/???/?????? / ???
+etimologizzata/Italiano/Traduzione: DEBUG: Unknown section: Referenze at ['etimologizzata']
+Cicero/Latino: DEBUG: Unknown section: Declinazione at ['Cicero']
+besinnungslos/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['besinnungslos']
+chitinoso: DEBUG: BOLD not properly closed on the same line at ['chitinoso'] parsing chitinoso/???/??????
+pizia: DEBUG: ITALIC not properly closed on the same line at ['pizia'] parsing pizia/???/?????? / ???
+occasus/Latino/Pronuncia: DEBUG: Unknown section: Parole discendenti (medesima etimologia) at ['occasus']
+Gegenteil: DEBUG: ITALIC not properly closed on the same line at ['Gegenteil'] parsing Gegenteil/???/?????? / ???
+etimologizzati/Italiano/Traduzione: DEBUG: Unknown section: Referenze at ['etimologizzati']
+wagen/Tedesco/Pronuncia: DEBUG: Unknown section: Coniugazione at ['wagen']
+Vergiftung: DEBUG: ITALIC not properly closed on the same line at ['Vergiftung'] parsing Vergiftung/???/?????? / ???
+blutrot: DEBUG: ITALIC not properly closed on the same line at ['blutrot'] parsing blutrot/???/?????? / ???
+blutrot/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['blutrot']
+synchron/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['synchron']
+brauen/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['brauen']
+congruus/Latino: DEBUG: Unknown section: Etymologia at ['congruus']
+congruus/Latino/Termini correlati: DEBUG: Unknown section: Parole discendenti at ['congruus']
+lisergico: DEBUG: ITALIC not properly closed on the same line at ['lisergico'] parsing lisergico/???/?????? / ???
+2026-10-29 09:44:34,686 INFO:   ... 501547/760538 pages (65.9%) processed, 00:01:10 remaining
+buttern/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['buttern']
+schick/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['schick']
+Aderlass: DEBUG: ITALIC not properly closed on the same line at ['Aderlass'] parsing Aderlass/???/?????? / ???
+Primulacee: DEBUG: ITALIC not properly closed on the same line at ['Primulacee'] parsing Primulacee/???/?????? / ???
+tot/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['tot']
+reduzieren/Tedesco/Parole derivate: DEBUG: Unknown section: Coniugazione at ['reduzieren']
+vicus/derivati in altre lingue e nei dialetti italiani: DEBUG: Unknown section: derivati in latino at ['vicus']
+Tubuliflore: DEBUG: ITALIC not properly closed on the same line at ['Tubuliflore'] parsing Tubuliflore/???/?????? / ???
+barsch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['barsch']
+manutentore tuttofare/Italiano: DEBUG: Unknown section: Etimologia at ['manutentore tuttofare']
+manutentore tuttofare/Italiano/Sostantivo: DEBUG: Unknown section: Esempi d'uso at ['manutentore tuttofare']
+manutentore tuttofare/Italiano/Termini correlati: DEBUG: Unknown section: Traduzioni at ['manutentore tuttofare']
+manutentore tuttofare/Italiano/Termini correlati: DEBUG: Unknown section: Voci correlate at ['manutentore tuttofare']
+hellblau/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['hellblau']
+kakifarben/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['kakifarben']
+Eselsbrücke: DEBUG: ITALIC not properly closed on the same line at ['Eselsbrücke'] parsing Eselsbrücke/???/?????? / ???
+enoteismo: DEBUG: ITALIC not properly closed on the same line at ['enoteismo'] parsing enoteismo/???/?????? / ???
+bardatura: DEBUG: ITALIC not properly closed on the same line at ['bardatura'] parsing bardatura/???/??????
+Hellseher: DEBUG: ITALIC not properly closed on the same line at ['Hellseher'] parsing Hellseher/???/?????? / ???
+dieffenbachia: DEBUG: ITALIC not properly closed on the same line at ['dieffenbachia'] parsing dieffenbachia/???/?????? / ???
+oranžový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['oranžový']
+2026-10-29 09:44:35,686 INFO:   ... 504974/760538 pages (66.4%) processed, 00:01:09 remaining
+purpurový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['purpurový']
+clangore: DEBUG: ITALIC not properly closed on the same line at ['clangore'] parsing clangore/???/?????? / ???
+modrý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['modrý']
+hnědý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['hnědý']
+grillen/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Coniugazione at ['grillen']
+horký/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['horký']
+horčejší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['horčejší']
+nejhorčejší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejhorčejší']
+dedication: DEBUG: ITALIC not properly closed on the same line at ['dedication'] parsing dedication/???/?????? / ???
+římský/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['římský']
+nackt/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['nackt']
+cabreo: DEBUG: ITALIC not properly closed on the same line at ['cabreo'] parsing cabreo/???/?????? / ???
+lästig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['lästig']
+Schwächling: DEBUG: ITALIC not properly closed on the same line at ['Schwächling'] parsing Schwächling/???/?????? / ???
+salzig/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['salzig']
+schwach/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['schwach']
+Sweatshirt: DEBUG: ITALIC not properly closed on the same line at ['Sweatshirt'] parsing Sweatshirt/???/?????? / ???
+slapen/Olandese/Verbo: DEBUG: Unknown section: Coniugazione at ['slapen']
+Aconito: DEBUG: BOLD not properly closed on the same line at ['Aconito'] parsing Aconito/???/??? ???
+steken/Olandese/Verbo: DEBUG: Unknown section: Coniugazione at ['steken']
+Mixer: DEBUG: ITALIC not properly closed on the same line at ['Mixer'] parsing Mixer/???/?????? / ???
+žlutý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['žlutý']
+gagà/Italiano/Traduzione: DEBUG: Unknown section: Fonti at ['gagà']
+riconciliare: DEBUG: ITALIC not properly closed on the same line at ['riconciliare'] parsing riconciliare/???/?????? / ???
+costume da sirena/Italiano/Traduzione: DEBUG: Unknown section: Annotazioni at ['costume da sirena']
+costume da sirena/Italiano/Traduzione: DEBUG: Unknown section: Fonti at ['costume da sirena']
+šedý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['šedý']
+fialový/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['fialový']
+okrový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['okrový']
+růžový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['růžový']
+béžový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['béžový']
+adone: DEBUG: ITALIC not properly closed on the same line at ['adone'] parsing adone/???/?????? / ???
+stříbrný/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['stříbrný']
+olivový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['olivový']
+šarlatový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['šarlatový']
+dōnum/Latino/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['dōnum']
+korálový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['korálový']
+lepší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['lepší']
+nejlepší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejlepší']
+cardiosclerosi: DEBUG: BOLD not properly closed on the same line at ['cardiosclerosi'] parsing cardiosclerosi/???/??? ???
+hameren/Olandese/Termini correlati: DEBUG: Unknown section: Coniugazione at ['hameren']
+garguglia: DEBUG: ITALIC not properly closed on the same line at ['garguglia'] parsing garguglia/???/?????? / ???
+2026-10-29 09:44:38,656 INFO:   ... 508101/760538 pages (66.8%) processed, 00:01:10 remaining
+plance/Italiano/Traduzione: DEBUG: Unknown section: * at ['plance']
+align: DEBUG: ITALIC not properly closed on the same line at ['align'] parsing align/???/?????? / ???
+pomalý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['pomalý']
+sprotuniane/Italiano: DEBUG: Unknown section: Definizione at ['sprotuniane']
+sprotuniane/Italiano/Pronuncia: DEBUG: Unknown section: Etimologia at ['sprotuniane']
+sprotuniane/Italiano/Pronuncia: DEBUG: Unknown section: Traduzioni at ['sprotuniane']
+sprotuniane/Italiano/Sinonimi: DEBUG: Unknown section: Note at ['sprotuniane']
+mít pravdu/Ceco/Locuzione verbale: DEBUG: HTML tag <div> not properly closed at ['mít pravdu'] parsing mít pravdu
+started on line 1, detected on line 88
+mít/Ceco/Verbo: DEBUG: HTML tag <div> not properly closed at ['mít'] parsing mít
+started on line 1, detected on line 88
+dlouhý/Ceco/Proverbi e modi di dire: DEBUG: Unknown section: Declinazione at ['dlouhý']
+krátký/Ceco/Proverbi e modi di dire: DEBUG: Unknown section: Declinazione at ['krátký']
+2026-10-29 09:44:39,657 INFO:   ... 516727/760538 pages (67.9%) processed, 00:01:07 remaining
+falsch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['falsch']
+verfassungswidrig/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['verfassungswidrig']
+Ermäßigung: DEBUG: ITALIC not properly closed on the same line at ['Ermäßigung'] parsing Ermäßigung/???/?????? / ???
+rychlý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['rychlý']
+2026-10-29 09:44:40,657 INFO:   ... 525432/760538 pages (69.1%) processed, 00:01:04 remaining
+Wärmepumpe: DEBUG: ITALIC not properly closed on the same line at ['Wärmepumpe'] parsing Wärmepumpe/???/?????? / ???
+Biowaffe: DEBUG: ITALIC not properly closed on the same line at ['Biowaffe'] parsing Biowaffe/???/?????? / ???
+španělský/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['španělský']
+2026-10-29 09:44:41,657 INFO:   ... 535306/760538 pages (70.4%) processed, 00:01:00 remaining
+dittongare/Italiano: DEBUG: Unknown section: Etimologia at ['dittongare']
+dittongare/Italiano/Verbo: DEBUG: Unknown section: Coniugazione at ['dittongare']
+dittongare/Italiano/Verbo: DEBUG: Unknown section: Termini derivati at ['dittongare']
+dittongare/Italiano/Verbo: DEBUG: Unknown section: Anagrammi at ['dittongare']
+2026-10-29 09:44:43,810 INFO:   ... 542590/760538 pages (71.3%) processed, 00:00:58 remaining
+2026-10-29 09:44:44,810 INFO:   ... 551554/760538 pages (72.5%) processed, 00:00:55 remaining
+2026-10-29 09:44:45,810 INFO:   ... 562515/760538 pages (74.0%) processed, 00:00:52 remaining
+2026-10-29 09:44:47,170 INFO:   ... 567800/760538 pages (74.7%) processed, 00:00:50 remaining
+Serendipität: DEBUG: ITALIC not properly closed on the same line at ['Serendipität'] parsing Serendipität/???/?????? / ???
+2026-10-29 09:45:13,342 INFO:   ... 574401/760538 pages (75.5%) processed, 00:00:57 remaining
+2026-10-29 09:45:14,342 INFO:   ... 582150/760538 pages (76.5%) processed, 00:00:54 remaining
+2026-10-29 09:45:15,342 INFO:   ... 598199/760538 pages (78.7%) processed, 00:00:48 remaining
+2026-10-29 09:45:16,342 INFO:   ... 610810/760538 pages (80.3%) processed, 00:00:43 remaining
+2026-10-29 09:45:17,342 INFO:   ... 622399/760538 pages (81.8%) processed, 00:00:39 remaining
+2026-10-29 09:45:18,343 INFO:   ... 629441/760538 pages (82.8%) processed, 00:00:37 remaining
+chudý/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['chudý']
+bohatý/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['bohatý']
+erratisch/Tedesco/Aggettivo: DEBUG: Unknown section: Declinazione at ['erratisch']
+2026-10-29 09:45:20,357 INFO:   ... 632228/760538 pages (83.1%) processed, 00:00:37 remaining
+2026-10-29 09:45:21,357 INFO:   ... 649371/760538 pages (85.4%) processed, 00:00:31 remaining
+širší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['širší']
+pomalejší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['pomalejší']
+laciný/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['laciný']
+lacinější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['lacinější']
+nejpomalejší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejpomalejší']
+nejlevnější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejlevnější']
+nejtlustší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejtlustší']
+2026-10-29 09:45:22,357 INFO:   ... 665873/760538 pages (87.6%) processed, 00:00:26 remaining
+کردن: DEBUG: HTML tag <div> not properly closed at ['کردن'] parsing کردن/???/?????? / ???
+started on line 23, detected on line 167
+dreiwöchig/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['dreiwöchig']
+داشتن: DEBUG: HTML tag <div> not properly closed at ['داشتن'] parsing داشتن/???/?????? / ???
+started on line 21, detected on line 138
+Hundewetter: DEBUG: ITALIC not properly closed on the same line at ['Hundewetter'] parsing Hundewetter/???/?????? / ???
+psí/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['psí']
+Wurstmacher: DEBUG: ITALIC not properly closed on the same line at ['Wurstmacher'] parsing Wurstmacher/???/?????? / ???
+hubený/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['hubený']
+unregelmäßig/Tedesco/Contrari: DEBUG: Unknown section: Declinazione at ['unregelmäßig']
+nejhubenější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejhubenější']
+gastronomisch/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['gastronomisch']
+hubenější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['hubenější']
+tvrdší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['tvrdší']
+nejtvrdší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejtvrdší']
+nejlacinější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejlacinější']
+chudší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['chudší']
+Naturalien: DEBUG: ITALIC not properly closed on the same line at ['Naturalien'] parsing Naturalien/???/?????? / ???
+nejchudší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejchudší']
+dražší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['dražší']
+nejdražší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejdražší']
+měkký/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['měkký']
+přátelský/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['přátelský']
+2026-10-29 09:45:23,357 INFO:   ... 687350/760538 pages (90.4%) processed, 00:00:19 remaining
+německý/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['německý']
+měkčí/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['měkčí']
+nejměkčí/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejměkčí']
+tlustý/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['tlustý']
+spinal/Tedesco/Pronuncia: DEBUG: Unknown section: Declinazione at ['spinal']
+široký/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['široký']
+český/Ceco/Parole derivate: DEBUG: Unknown section: Declinazione at ['český']
+úzký/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['úzký']
+nejširší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejširší']
+nejužší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['nejužší']
+bytový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['bytový']
+karmínový/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['karmínový']
+Steebock: DEBUG: ITALIC not properly closed on the same line at ['Steebock'] parsing Steebock/???/?????? / ???
+elettrolito: DEBUG: BOLD not properly closed on the same line at ['elettrolito'] parsing elettrolito/???/??? ???
+Waassermann: DEBUG: ITALIC not properly closed on the same line at ['Waassermann'] parsing Waassermann/???/?????? / ???
+Stärenzeechen: DEBUG: ITALIC not properly closed on the same line at ['Stärenzeechen'] parsing Stärenzeechen/???/?????? / ???
+Eleuterotanatos/Eleuterotanatos: DEBUG: Unknown section: Italiano at ['Eleuterotanatos']
+Eleuterotanatos/Eleuterotanatos/Sostantivo: DEBUG: Unknown section: Etimologia at ['Eleuterotanatos']
+Eleuterotanatos/Eleuterotanatos/Contrari: DEBUG: Unknown section: Esempi at ['Eleuterotanatos']
+Eleuterotanatos/Eleuterotanatos/Contrari: DEBUG: Unknown section: Traduzioni at ['Eleuterotanatos']
+inhärent/Tedesco/Etimologia / Derivazione: DEBUG: Unknown section: Declinazione at ['inhärent']
+drahý/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['drahý']
+levný/Ceco/Contrari: DEBUG: Unknown section: Declinazione at ['levný']
+světlý/Ceco/Termini correlati: DEBUG: Unknown section: Declinazione at ['světlý']
+levnější/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['levnější']
+tlustší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['tlustší']
+užší/Ceco/Pronuncia: DEBUG: Unknown section: Declinazione at ['užší']
+2026-10-29 09:45:24,825 INFO:   ... 713001/760538 pages (93.7%) processed, 00:00:12 remaining
+factual: DEBUG: ITALIC not properly closed on the same line at ['factual'] parsing factual/???/?????? / ???
+factual: DEBUG: ITALIC not properly closed on the same line at ['factual'] parsing factual/???/?????? / ???
+ponder: DEBUG: ITALIC not properly closed on the same line at ['ponder'] parsing ponder/???/?????? / ???
+2026-10-29 09:45:25,825 INFO:   ... 746902/760538 pages (98.2%) processed, 00:00:03 remaining
+2026-10-29 09:45:26,727 INFO: Reprocessing wiktionary complete
+2026-10-29 09:45:27,105 INFO: Extracting pages from namespace Module to tar file /home/ubuntu/temp-wiktionary/editions/it/modules.tar
+2026-10-29 09:45:27,293 INFO: Extracting pages from namespace Template to tar file /home/ubuntu/temp-wiktionary/editions/it/templates.tar
+MINOR it WIKTWORDS ENDED: Thu Oct 29 09:45:28 AM EET 2026
