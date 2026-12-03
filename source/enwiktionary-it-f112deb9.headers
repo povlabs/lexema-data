@@ -1,0 +1,12 @@
+GET https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl
+HTTP 200
+server: nginx/1.24.0 (Ubuntu)
+date: Wed, 02 Dec 2026 19:47:19 GMT
+content-type: application/octet-stream
+content-length: 779439733
+last-modified: Fri, 30 Oct 2026 22:55:06 GMT
+connection: keep-alive
+etag: "6ae5204a-2e754e75"
+expires: Wed, 02 Dec 2026 19:57:19 GMT
+cache-control: max-age=600
+accept-ranges: bytes

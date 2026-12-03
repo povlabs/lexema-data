@@ -58,3 +58,29 @@ Since hueypov/lexema ADR 0025, newer kaikki releases are applied to the dictiona
 | `itwiktionary-20260901-pages-articles.xml.bz2` | SHA-1 `c72d2411b1de…` (full value in `KNOWN_DUMPS`) | 71,291,038 bytes |
 
 The archive was retrieved from kaikki.org on 2026-09-28. The dump was downloaded from dumps.wikimedia.org. Both are upstream data under CC BY-SA 4.0, unmodified. The July files above stay unchanged.
+
+## English Wiktionary extract enwiktionary-it-f112deb9 (October 2026)
+
+`enwiktionary-it-f112deb9.jsonl.gz` is Kaikki's post-processed extract of the Italian entries of the
+**English** Wiktionary. Lexema's offline English-meanings job reads it under rule
+`enwiktionary-meaning/v1` (povlabs/lexema ADR 0038, [#933](https://github.com/povlabs/lexema/issues/933)).
+It is not an Italian release and is never seeded.
+
+Kaikki overwrites the download URL in place, publishes no checksum and marks the download deprecated, so
+this is the pinned copy: the exact bytes Kaikki served, compressed with `gzip -9 -n`. Decompressed, they
+are the file Kaikki published, byte for byte. Lexema checks both checksums before it reads a line.
+
+| | |
+|---|---|
+| Source | `https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl` |
+| Built | 2026-10-30, from the enwiktionary dump dated 2026-10-01 (wiktextract `19f9a30` and `6f96ddf`, as kaikki.org/dictionary/Italian/ says) |
+| Last-Modified | Fri, 30 Oct 2026 22:55:06 GMT |
+| Downloaded | 2026-12-02 (response headers in `enwiktionary-it-f112deb9.headers`) |
+| SHA-256, as served | `f112deb9747b7f33f4247da4999dfba0aa739bb4aaff9dd42fdf0615918a9c11` |
+| Size, as served | 779,439,733 bytes, 624,122 lines (all `lang_code` `it`) |
+| SHA-256, this `.gz` | `caf7d3341a589fa03117bc2453c13f92667b2ac2f0af901b06942fb239751bdd` |
+| Size, this `.gz` | 64,291,832 bytes |
+
+This is upstream data from English Wiktionary under CC BY-SA 4.0 (Wiktionary's text is also under the
+GFDL), unmodified except for the compression. Credit goes to English Wiktionary's contributors and to
+Kaikki.org (Tatu Ylonen, *Wiktextract: Wiktionary as Machine-Readable Structured Data*, LREC 2022).
